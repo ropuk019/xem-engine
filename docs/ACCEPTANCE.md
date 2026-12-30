@@ -1,5 +1,8 @@
 # Acceptance audit (independent re-check)
 
+Repository: https://github.com/ropuk019/xem-engine
+Initial commit: `ab2a525e22d0cc794145530feee9c83f312653d4` (XEM Engine 0.1.0)
+
 Statuses: PASS = verified by execution in this repo; PARTIAL = implemented but
 coverage/feature gaps remain; FAIL / NOT TESTED / NOT SUPPORTED as marked.
 Evidence lives in `evidence/` (logs, screenshots, recording, reports) and in

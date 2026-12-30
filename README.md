@@ -89,3 +89,7 @@ third_party/ lua 5.4.7, stb (vendored, no downloads needed to build)
   device/emulator** during development (no device attached).
 
 License: MIT (see LICENSE). Vendored Lua (MIT) and stb (public domain/MIT).
+
+Repository: https://github.com/ropuk019/xem-engine ·
+Demo video: `evidence/recordings/xem-engine-demo.mp4` ·
+Audit: [docs/ACCEPTANCE.md](docs/ACCEPTANCE.md)
