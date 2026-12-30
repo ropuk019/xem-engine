@@ -1,0 +1,35 @@
+[0/2] Re-checking globbed directories...
+[1/26] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/AgentServer.cpp.o
+[2/26] Building CXX object CMakeFiles/xem_engine.dir/engine/anim/Anim.cpp.o
+[3/26] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Cli.cpp.o
+[4/26] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/Registry.cpp.o
+[5/26] Building CXX object CMakeFiles/xem_engine.dir/engine/diagnostics/Diagnostics.cpp.o
+[6/26] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Tools.cpp.o
+[7/26] Building CXX object CMakeFiles/xem_engine.dir/engine/nav/Nav.cpp.o
+[8/26] Building CXX object CMakeFiles/xem_engine.dir/engine/physics/Physics.cpp.o
+[9/26] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Renderer.cpp.o
+[10/26] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/BuildExport.cpp.o
+[11/26] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Playtest.cpp.o
+[12/26] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o
+[13/26] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/ScriptBindings.cpp.o
+[14/26] Building CXX object CMakeFiles/xem_engine.dir/engine/ui/UIRenderer.cpp.o
+[15/26] Building CXX object CMakeFiles/xem_engine.dir/engine/scene/Scene.cpp.o
+[16/26] Building CXX object CMakeFiles/xem_engine.dir/engine/worldgen/WorldGen.cpp.o
+[17/26] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o
+FAILED: [code=1] CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/tests -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIE -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o -MF CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o.d -o CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp:5:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:125:17: error: no matching function for call to object of type '(lambda at /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp:68:38)'
+  125 |                 f(e, *get<Cs>(e)...);
+      |                 ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp:68:7: note: in instantiation of function template specialization 'xem::Registry::each<xem::Transform, xem::HierarchyComp, (lambda at /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp:68:38)>' requested here
+   68 |     r.each<Transform, HierarchyComp>([&](Entity, Transform&){ ++seen; });
+      |       ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp:68:38: note: candidate function not viable: requires 2 arguments, but 3 were provided
+   68 |     r.each<Transform, HierarchyComp>([&](Entity, Transform&){ ++seen; });
+      |                                      ^   ~~~~~~~~~~~~~~~~~~
+1 error generated.
+[18/26] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/ComponentRegistry.cpp.o
+[19/26] Building CXX object CMakeFiles/xem_tests.dir/tests/integration/IntegrationTests.cpp.o
+[20/26] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/SystemsTests.cpp.o
+ninja: build stopped: subcommand failed.

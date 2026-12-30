@@ -1,0 +1,7 @@
+[0/2] Re-checking globbed directories...
+[1/7] Building CXX object CMakeFiles/xem.dir/cli/main.cpp.o
+[2/7] Building CXX object CMakeFiles/xem_engine.dir/engine/ui/UIRenderer.cpp.o
+[3/7] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/ScriptBindings.cpp.o
+[4/7] Building CXX object CMakeFiles/xem_engine.dir/engine/worldgen/WorldGen.cpp.o
+[5/7] Linking CXX static library libxem_engine.a
+[6/7] Linking CXX executable bin/xem

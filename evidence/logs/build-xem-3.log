@@ -1,0 +1,24 @@
+[0/2] Re-checking globbed directories...
+[1/10] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/ScriptBindings.cpp.o
+FAILED: [code=1] CMakeFiles/xem_engine.dir/engine/runtime/ScriptBindings.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIC -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_engine.dir/engine/runtime/ScriptBindings.cpp.o -MF CMakeFiles/xem_engine.dir/engine/runtime/ScriptBindings.cpp.o.d -o CMakeFiles/xem_engine.dir/engine/runtime/ScriptBindings.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/ScriptBindings.cpp
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/ScriptBindings.cpp:536:13: error: use of undeclared identifier 'XEM_WARN'
+  536 |             XEM_WARN("script", sc->path + ": " + err);
+      |             ^~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/ScriptBindings.cpp:544:13: error: use of undeclared identifier 'XEM_WARN'
+  544 |             XEM_WARN("script", sc->path + " start: " + err);
+      |             ^~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/ScriptBindings.cpp:561:17: error: use of undeclared identifier 'XEM_WARN'
+  561 |                 XEM_WARN("script", sc->path + " Start: " + err);
+      |                 ^~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/ScriptBindings.cpp:586:17: error: use of undeclared identifier 'XEM_WARN'
+  586 |                 XEM_WARN("script", "entity_" + std::to_string(id) + " Update: " + err);
+      |                 ^~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/ScriptBindings.cpp:608:13: error: use of undeclared identifier 'XEM_WARN'
+  608 |             XEM_WARN("script", "OnCollision: " + err);
+      |             ^~~~~~~~
+5 errors generated.
+[2/10] Building CXX object CMakeFiles/xem_engine.dir/engine/scene/Scene.cpp.o
+[3/10] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Playtest.cpp.o
+[4/10] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o
+ninja: build stopped: subcommand failed.

@@ -1,0 +1,37 @@
+[0/2] Re-checking globbed directories...
+-- GLOB mismatch!
+The following files were added:
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ai/BehaviorTree.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/anim/Anim.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/audio/Audio.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/diagnostics/Diagnostics.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/nav/Nav.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/net/Net.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/scripting/LuaEngine.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ui/UIRenderer.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/worldgen/WorldGen.cpp
+[1/2] Re-running CMake...
+-- XEM Engine 0.1.0 configured: Clang 21.1.8
+-- Configuring done (0.2s)
+-- Generating done (0.2s)
+-- Build files have been written to: /data/user/0/ai.antigem/files/home/projects/xem-engine/build
+[0/4] Re-checking globbed directories...
+[1/19] Building CXX object CMakeFiles/xem_engine.dir/engine/audio/Audio.cpp.o
+FAILED: [code=1] CMakeFiles/xem_engine.dir/engine/audio/Audio.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIC -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_engine.dir/engine/audio/Audio.cpp.o -MF CMakeFiles/xem_engine.dir/engine/audio/Audio.cpp.o.d -o CMakeFiles/xem_engine.dir/engine/audio/Audio.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/audio/Audio.cpp
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/audio/Audio.cpp:165:19: error: implicit instantiation of undefined template 'std::basic_ofstream<char>'
+  165 |     std::ofstream f(path, std::ios::binary | std::ios::trunc);
+      |                   ^
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__fwd/fstream.h:26:7: note: template is declared here
+   26 | class basic_ofstream;
+      |       ^
+1 error generated.
+[2/19] Building CXX object CMakeFiles/xem_engine.dir/engine/ai/BehaviorTree.cpp.o
+[3/19] Building CXX object CMakeFiles/xem_engine.dir/engine/anim/Anim.cpp.o
+[4/19] Building CXX object CMakeFiles/xem_engine.dir/engine/diagnostics/Diagnostics.cpp.o
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/diagnostics/Diagnostics.cpp:185:32: warning: variable 'mat' set but not used [-Wunused-but-set-variable]
+  185 |                 else if (auto* mat = scene.registry.get<MeshRenderer>(e)) {
+      |                                ^
+1 warning generated.
+ninja: build stopped: subcommand failed.

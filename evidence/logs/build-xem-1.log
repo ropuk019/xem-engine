@@ -1,0 +1,47 @@
+[0/2] Re-checking globbed directories...
+-- GLOB mismatch!
+The following files were added:
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/agent/AgentServer.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/agent/Cli.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/agent/Tools.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/editor/EmbeddedAssets.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/BuildExport.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Engine.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Playtest.cpp
+  +/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/ScriptBindings.cpp
+[1/2] Re-running CMake...
+-- XEM Engine 0.1.0 configured: Clang 21.1.8
+-- Configuring done (0.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: /data/user/0/ai.antigem/files/home/projects/xem-engine/build
+[0/4] Re-checking globbed directories...
+[1/24] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Tools.cpp.o
+FAILED: [code=1] CMakeFiles/xem_engine.dir/engine/agent/Tools.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIC -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_engine.dir/engine/agent/Tools.cpp.o -MF CMakeFiles/xem_engine.dir/engine/agent/Tools.cpp.o.d -o CMakeFiles/xem_engine.dir/engine/agent/Tools.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/agent/Tools.cpp
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/agent/Tools.cpp:428:60: error: too many arguments to function call, expected 2, have 3
+  427 |                                                 : fs::join(e.manifest.root, "assets",
+      |                                                   ~~~~~~~~
+  428 |                                                            fs::baseName(destRel));
+      |                                                            ^~~~~~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Fs.h:24:13: note: 'join' declared here
+   24 | std::string join(const std::string& a, const std::string& b);
+      |             ^    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/agent/Tools.cpp:695:47: error: too many arguments to function call, expected 2, have 3
+  694 |                                    : fs::join(e.manifest.root, "captures",
+      |                                      ~~~~~~~~
+  695 |                                               "capture_" + std::to_string(e.frameCount) + ".png");
+      |                                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Fs.h:24:13: note: 'join' declared here
+   24 | std::string join(const std::string& a, const std::string& b);
+      |             ^    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/agent/Tools.cpp:737:88: error: too many arguments to function call, expected 2, have 3
+  737 |                             auto txt = fs::readText(fs::join(e.manifest.root, "tests", f));
+      |                                                     ~~~~~~~~                           ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Fs.h:24:13: note: 'join' declared here
+   24 | std::string join(const std::string& a, const std::string& b);
+      |             ^    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3 errors generated.
+[2/24] Building CXX object CMakeFiles/xem_engine.dir/engine/anim/Anim.cpp.o
+[3/24] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/AgentServer.cpp.o
+[4/24] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Cli.cpp.o
+ninja: build stopped: subcommand failed.

@@ -1,0 +1,15 @@
+ecs sink=1.01e+07 alive=50000
+physics bodies=301 contacts=319
+json total=0
+{
+  "ecs_100k_create_query_destroy_s": 0.28466,
+  "physics_300_bodies_300_steps_s": 1.130474,
+  "physics_contacts": 319,
+  "render_200_objects_20_frames_s": 0.659318,
+  "render_frame_ms": 32.9659,
+  "render_draw_calls": 0,
+  "render_triangles": 0,
+  "json_parse_100k_docs_s": 0.000262,
+  "worldgen_field_s": 0.001444,
+  "worldgen_entities": 243
+}

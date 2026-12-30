@@ -1,0 +1,7 @@
+FAIL [project_agent_scene_and_play_lifecycle] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/integration/IntegrationTests.cpp:31: upd.find("success")->asBool()
+FAIL [project_agent_scene_and_play_lifecycle] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/integration/IntegrationTests.cpp:47: t && t->position.x==3 && t->position.y==4 && t->position.z==5
+PASS playtest_scenario_records_frame
+FAIL [validator_detects_broken_script_and_missing_asset] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/integration/IntegrationTests.cpp:93: e.diagnostics.errorCount() >= 2
+FAIL [validator_detects_broken_script_and_missing_asset] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/integration/IntegrationTests.cpp:99: foundScript
+FAIL [validator_detects_broken_script_and_missing_asset] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/integration/IntegrationTests.cpp:100: foundAsset
+FAIL [math_vectors_and_matrices] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp:16: ::xemtest::near((Vec3::cross({1,0,0}, {0,1,0}).y), (1))

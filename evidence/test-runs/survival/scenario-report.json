@@ -1,0 +1,64 @@
+{
+  "success": true,
+  "frames_run": 3600,
+  "passed": 4,
+  "failed": 0,
+  "assertions": [
+    {
+      "type": "component",
+      "frame": 300,
+      "ok": true,
+      "actual": "90",
+      "expected": 0
+    },
+    {
+      "type": "entity_exists",
+      "frame": 3599,
+      "ok": true,
+      "actual": "entity_107"
+    },
+    {
+      "type": "entity_exists",
+      "frame": 3599,
+      "ok": true,
+      "actual": "entity_116"
+    },
+    {
+      "type": "component",
+      "frame": 3599,
+      "ok": true,
+      "actual": "0",
+      "expected": 0
+    }
+  ],
+  "screenshots": [
+    {
+      "frame": 120,
+      "path": "evidence/test-runs/survival/bot_start.png"
+    },
+    {
+      "frame": 1200,
+      "path": "evidence/test-runs/survival/bot_mid.png"
+    },
+    {
+      "frame": 3000,
+      "path": "evidence/test-runs/survival/bot_late.png"
+    }
+  ],
+  "telemetry": {
+    "frame": 3600,
+    "time": 59.999256,
+    "fps": 59.999996,
+    "frame_ms_avg": 1.9543912,
+    "frame_ms_max": 4.007,
+    "draw_calls": 22,
+    "triangles": 456,
+    "entities": 152,
+    "particles": 35,
+    "physics_bodies": 36,
+    "contacts": 35,
+    "lua_memory_kb": 76,
+    "audio_voices": 0,
+    "state": "playing"
+  }
+}

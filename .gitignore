@@ -1,0 +1,27 @@
+build/
+out/
+dist/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+compile_commands.json
+.cache/
+.DS_Store
+# Agent runtime artifacts inside projects
+**/.xem/agent-log.jsonl
+**/.xem/runtime/
+# Evidence raw frame dumps (keep reports + selected screenshots/video)
+evidence/recordings/frames/
+evidence/recordings/audio/
+# Android local
+android/local.properties
+android/.gradle/
+android/build/
+*.apk
+!evidence/**/*.apk
+*.idsig
+core
+core.*

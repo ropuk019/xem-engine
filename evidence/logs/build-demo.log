@@ -1,0 +1,732 @@
+Created XEM project 'XEMSurvival' at /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival
+  next: xem serve /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival   (editor)
+        xem run /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival --frames 300
+Generated 9 WAV clips and 10 materials in /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival/assets
+Validating /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_18 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_19 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_20 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_22 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_22 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_23 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_23 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_24 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_24 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_26 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_26 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_26 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_27 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_27 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_27 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_28 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_28 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_28 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_30 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_30 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_30 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_30 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_31 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_31 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_31 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_31 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_32 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_32 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_32 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_32 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_34 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_34 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_34 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_34 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_34 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_35 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_35 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_35 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_35 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_35 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_36 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_36 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_36 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_36 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_36 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_38 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_38 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_38 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_38 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_38 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_38 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_39 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_39 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_39 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_39 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_39 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_39 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_40 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_40 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_40 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_40 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_40 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_40 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_42 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_42 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_42 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_42 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_42 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_42 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_42 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_43 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_43 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_43 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_43 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_43 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_43 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_43 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_44 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_44 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_44 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_44 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_44 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_44 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_44 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_46 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_46 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_46 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_46 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_46 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_46 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_46 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_46 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_47 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_47 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_47 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_47 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_47 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_47 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_47 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_47 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_48 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_48 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_48 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_48 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_48 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_48 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_48 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_48 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_50 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_50 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_50 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_50 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_50 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_50 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_50 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_50 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_50 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_51 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_51 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_51 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_51 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_51 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_51 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_51 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_51 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_51 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_52 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_52 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_52 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_52 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_52 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_52 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_52 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_52 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_52 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_54 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_54 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_54 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_54 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_54 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_54 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_54 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_54 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_54 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_54 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_55 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_55 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_55 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_55 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_55 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_55 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_55 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_55 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_55 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_55 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_56 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_56 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_56 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_56 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_56 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_56 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_56 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_56 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_56 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_56 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_58 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_58 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_58 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_58 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_58 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_58 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_58 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_58 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_58 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_58 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_58 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_59 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_59 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_59 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_59 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_59 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_59 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_59 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_59 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_59 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_59 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_59 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_60 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_60 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_60 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_60 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_60 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_60 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_60 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_60 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_60 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_60 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_60 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_62 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_62 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_62 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_62 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_62 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_62 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_62 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_62 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_62 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_62 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_62 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_62 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_63 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_63 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_63 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_63 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_63 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_63 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_63 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_63 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_63 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_63 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_63 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_63 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_64 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_64 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_64 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_64 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_64 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_64 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_64 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_64 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_64 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_64 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_64 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_64 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_66 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_67 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_68 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_70 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_71 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_72 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Trunk'. (entity entity_74 (Trunk))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves'. (entity entity_75 (Leaves))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[warning] XEM-SCENE-005 scene: Duplicate entity name 'Leaves2'. (entity entity_76 (Leaves2))
+    -> Give entities unique names for script lookups.
+[info] XEM-OK validator: Validation passed for 'XEMSurvival': 1 scene(s).
+0 error(s), 360 warning(s)
++ /data/user/0/ai.antigem/files/home/projects/xem-engine/build/bin/xem new XEMSurvival --dir /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival
++ /data/user/0/ai.antigem/files/home/projects/xem-engine/build/bin/xem make-assets /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival
+world: {'id': 5, 'entities': 99, 'roots': 49, 'terrain_mesh': '', 'spawn_points': ['gen_PlayerSpawn', 'gen_EnemySpawn_0', 'gen_EnemySpawn_1', 'gen_EnemySpawn_2', 'gen_EnemySpawn_3'], 'mode': 'field', 'seed': 20261230, 'success': True, 'operation': 'world.generate'}
++ /data/user/0/ai.antigem/files/home/projects/xem-engine/build/bin/xem validate /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival
+Demo built at /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival

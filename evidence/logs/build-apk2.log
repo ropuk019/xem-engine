@@ -1,0 +1,11 @@
+== project: XEMSurvival  apk: demos/xem-survival/dist/XEMSurvival-android-arm64.apk
+== compiling libxem.so
+/data/user/0/ai.antigem/files/usr/tmp/xem-apk.jj1ruQ/lib/arm64-v8a/libxem.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, for Android 24, built by NDK r30 (16248370), not stripped
+== compiling Java
+warning: [options] bootstrap class path not set in conjunction with -source 8
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+4 warnings
+== packaging APK
+cp: '/data/user/0/ai.antigem/files/usr/tmp/xem-apk.jj1ruQ/classes.dex' and '/data/user/0/ai.antigem/files/usr/tmp/xem-apk.jj1ruQ/classes.dex' are the same file

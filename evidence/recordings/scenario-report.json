@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "frames_run": 1800,
+  "passed": 0,
+  "failed": 0,
+  "assertions": [],
+  "screenshots": [],
+  "telemetry": {
+    "frame": 1800,
+    "time": 29.999718,
+    "fps": 59.999882,
+    "frame_ms_avg": 2.6752634,
+    "frame_ms_max": 5.2010002,
+    "draw_calls": 85,
+    "triangles": 4290,
+    "entities": 152,
+    "particles": 35,
+    "physics_bodies": 36,
+    "contacts": 35,
+    "lua_memory_kb": 75,
+    "audio_voices": 0,
+    "state": "playing"
+  }
+}

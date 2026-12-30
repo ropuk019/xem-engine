@@ -1,0 +1,50 @@
+[0/2] Re-checking globbed directories...
+[1/15] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/Registry.cpp.o
+[2/15] Building CXX object CMakeFiles/xem_engine.dir/engine/audio/Audio.cpp.o
+[3/15] Building CXX object CMakeFiles/xem_engine.dir/engine/diagnostics/Diagnostics.cpp.o
+[4/15] Building CXX object CMakeFiles/xem_engine.dir/engine/net/Net.cpp.o
+[5/15] Building CXX object CMakeFiles/xem_engine.dir/engine/nav/Nav.cpp.o
+[6/15] Building CXX object CMakeFiles/xem_engine.dir/engine/physics/Physics.cpp.o
+FAILED: [code=1] CMakeFiles/xem_engine.dir/engine/physics/Physics.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIC -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_engine.dir/engine/physics/Physics.cpp.o -MF CMakeFiles/xem_engine.dir/engine/physics/Physics.cpp.o.d -o CMakeFiles/xem_engine.dir/engine/physics/Physics.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.cpp
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.cpp:244:29: error: assigning to 'u64' (aka 'unsigned long') from incompatible type 'const Entity'
+  244 |             best.entity = s.entity;
+      |                           ~~^~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.cpp:262:35: error: assigning to 'u64' (aka 'unsigned long') from incompatible type 'Entity'
+  262 |                     best.entity = e;
+      |                                   ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.cpp:289:19: error: 'Shape' is a private member of 'xem::PhysicsWorld'
+  289 |     PhysicsWorld::Shape shape;
+      |                   ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.h:42:12: note: declared private here
+   42 |     struct Shape {
+      |            ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.cpp:295:41: error: 'Shape' is a private member of 'xem::PhysicsWorld'
+  295 | bool contactBetween(const PhysicsWorld::Shape& A, const PhysicsWorld::Shape& B, Contact& c) {
+      |                                         ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.h:42:12: note: declared private here
+   42 |     struct Shape {
+      |            ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.cpp:295:71: error: 'Shape' is a private member of 'xem::PhysicsWorld'
+  295 | bool contactBetween(const PhysicsWorld::Shape& A, const PhysicsWorld::Shape& B, Contact& c) {
+      |                                                                       ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.h:42:12: note: declared private here
+   42 |     struct Shape {
+      |            ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.cpp:314:25: error: 'Shape' is a private member of 'xem::PhysicsWorld'
+  314 |     const PhysicsWorld::Shape* sph = nullptr;
+      |                         ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.h:42:12: note: declared private here
+   42 |     struct Shape {
+      |            ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.cpp:315:25: error: 'Shape' is a private member of 'xem::PhysicsWorld'
+  315 |     const PhysicsWorld::Shape* oth = nullptr;
+      |                         ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/physics/Physics.h:42:12: note: declared private here
+   42 |     struct Shape {
+      |            ^
+7 errors generated.
+[7/15] Building CXX object CMakeFiles/xem_engine.dir/engine/render/RenderAssets.cpp.o
+[8/15] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Renderer.cpp.o
+[9/15] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/ComponentRegistry.cpp.o
+ninja: build stopped: subcommand failed.

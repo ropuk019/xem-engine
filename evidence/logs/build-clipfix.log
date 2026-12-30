@@ -1,0 +1,11 @@
+[0/2] Re-checking globbed directories...
+[1/11] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Rasterizer.cpp.o
+[2/11] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Renderer.cpp.o
+[3/11] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o
+[4/11] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Playtest.cpp.o
+[5/11] Linking CXX static library libxem_engine.a
+[6/11] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/SystemsTests.cpp.o
+[7/11] Building CXX object CMakeFiles/xem_bench.dir/tests/performance/bench_main.cpp.o
+[8/11] Linking CXX executable bin/xem
+[9/11] Linking CXX executable bin/xem_tests
+[10/11] Linking CXX executable bin/xem_bench

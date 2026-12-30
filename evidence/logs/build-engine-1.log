@@ -1,0 +1,291 @@
+[0/2] Re-checking globbed directories...
+[1/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lbaselib.c.o
+[2/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lauxlib.c.o
+[3/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lcorolib.c.o
+[4/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lctype.c.o
+[5/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ldblib.c.o
+[6/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lapi.c.o
+[7/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lcode.c.o
+[8/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lfunc.c.o
+[9/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ldump.c.o
+[10/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/linit.c.o
+[11/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ldebug.c.o
+[12/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ldo.c.o
+[13/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lmathlib.c.o
+[14/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/liolib.c.o
+[15/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lmem.c.o
+[16/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/loadlib.c.o
+[17/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/llex.c.o
+[18/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lopcodes.c.o
+[19/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lobject.c.o
+[20/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/loslib.c.o
+[21/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lgc.c.o
+[22/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lstate.c.o
+[23/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lstring.c.o
+[24/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ltablib.c.o
+[25/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ltm.c.o
+[26/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ltable.c.o
+[27/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lparser.c.o
+[28/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lutf8lib.c.o
+[29/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lstrlib.c.o
+[30/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lzio.c.o
+[31/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lundump.c.o
+[32/47] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lvm.c.o
+[33/47] Linking C static library libxem_lua.a
+[34/47] Building CXX object CMakeFiles/xem_engine.dir/engine/core/Json.cpp.o
+FAILED: [code=1] CMakeFiles/xem_engine.dir/engine/core/Json.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIC -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_engine.dir/engine/core/Json.cpp.o -MF CMakeFiles/xem_engine.dir/engine/core/Json.cpp.o.d -o CMakeFiles/xem_engine.dir/engine/core/Json.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.cpp
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.cpp:1:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:18:5: error: default member initializer for 'type' needed within definition of enclosing class 'JVal' outside of member functions
+   18 |     JVal() = default;
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:63:66: note: in evaluation of exception specification for 'xem::JVal::JVal' needed here
+   63 |     static JVal parseOr(const std::string& text, JVal fallback = JVal()) {
+      |                                                                  ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:11:10: note: default member initializer declared here
+   11 |     Type type = Null;
+      |          ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:18:5: error: default member initializer for 'b' needed within definition of enclosing class 'JVal' outside of member functions
+   18 |     JVal() = default;
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:12:10: note: default member initializer declared here
+   12 |     bool b = false;
+      |          ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:18:5: error: default member initializer for 'n' needed within definition of enclosing class 'JVal' outside of member functions
+   18 |     JVal() = default;
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:13:12: note: default member initializer declared here
+   13 |     double n = 0;
+      |            ^
+3 errors generated.
+[35/47] Building CXX object CMakeFiles/xem_engine.dir/engine/core/Log.cpp.o
+[36/47] Building CXX object CMakeFiles/xem_engine.dir/engine/core/Fs.cpp.o
+[37/47] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/ComponentRegistry.cpp.o
+FAILED: [code=1] CMakeFiles/xem_engine.dir/engine/ecs/ComponentRegistry.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIC -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_engine.dir/engine/ecs/ComponentRegistry.cpp.o -MF CMakeFiles/xem_engine.dir/engine/ecs/ComponentRegistry.cpp.o.d -o CMakeFiles/xem_engine.dir/engine/ecs/ComponentRegistry.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:1:
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:5:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:18:5: error: default member initializer for 'type' needed within definition of enclosing class 'JVal' outside of member functions
+   18 |     JVal() = default;
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:63:66: note: in evaluation of exception specification for 'xem::JVal::JVal' needed here
+   63 |     static JVal parseOr(const std::string& text, JVal fallback = JVal()) {
+      |                                                                  ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:11:10: note: default member initializer declared here
+   11 |     Type type = Null;
+      |          ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:18:5: error: default member initializer for 'b' needed within definition of enclosing class 'JVal' outside of member functions
+   18 |     JVal() = default;
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:12:10: note: default member initializer declared here
+   12 |     bool b = false;
+      |          ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:18:5: error: default member initializer for 'n' needed within definition of enclosing class 'JVal' outside of member functions
+   18 |     JVal() = default;
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Json.h:13:12: note: default member initializer declared here
+   13 |     double n = 0;
+      |            ^
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:1:
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:6:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:27:25: error: redefinition of 'entities' as different kind of symbol
+   27 |     std::vector<Entity> entities() const override { return entities; }
+      |                         ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:22:25: note: previous definition is here
+   22 |     std::vector<Entity> entities;
+      |                         ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:92:24: error: no viable overloaded '='
+   92 |             pools[key] = std::move(p);
+      |             ~~~~~~~~~~ ^ ~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:104:16: note: in instantiation of function template specialization 'xem::Registry::pool<xem::Transform>' requested here
+  104 |         return pool<T>().add(e, std::move(value));
+      |                ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:76:33: note: in instantiation of function template specialization 'xem::Registry::add<xem::Transform>' requested here
+   76 |             if (!r.has<T>(e)) r.add<T>(e);
+      |                                 ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:185:5: note: in instantiation of function template specialization 'xem::ComponentRegistry::reg<xem::Transform>' requested here
+  185 |     reg<Transform>("Transform", "Position, rotation (euler radians) and scale.", {
+      |     ^
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__memory/unique_ptr.h:226:67: note: candidate function not viable: no known conversion from '__libcpp_remove_reference_t<std::unique_ptr<xem::Pool<xem::Transform>, std::default_delete<xem::Pool<xem::Transform>>> &>' (aka 'std::unique_ptr<xem::Pool<xem::Transform>>') to 'unique_ptr<xem::IPool>' for 1st argument
+  226 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX23 unique_ptr& operator=(unique_ptr&& __u) _NOEXCEPT {
+      |                                                                   ^         ~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__memory/unique_ptr.h:258:67: note: candidate function not viable: no known conversion from '__libcpp_remove_reference_t<std::unique_ptr<xem::Pool<xem::Transform>, std::default_delete<xem::Pool<xem::Transform>>> &>' (aka 'std::unique_ptr<xem::Pool<xem::Transform>>') to 'nullptr_t' (aka 'std::nullptr_t') for 1st argument
+  258 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX23 unique_ptr& operator=(nullptr_t) _NOEXCEPT {
+      |                                                                   ^         ~~~~~~~~~
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__memory/unique_ptr.h:129:38: note: candidate function (the implicit copy assignment operator) not viable: no known conversion from '__libcpp_remove_reference_t<std::unique_ptr<xem::Pool<xem::Transform>, std::default_delete<xem::Pool<xem::Transform>>> &>' (aka 'std::unique_ptr<xem::Pool<xem::Transform>>') to 'const unique_ptr<xem::IPool>' for 1st argument
+  129 | class _LIBCPP_UNIQUE_PTR_TRIVIAL_ABI unique_ptr {
+      |                                      ^~~~~~~~~~
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__memory/unique_ptr.h:236:67: note: candidate template ignored: requirement 'is_convertible<xem::Pool<xem::Transform> *, xem::IPool *>::value' was not satisfied [with _Up = xem::Pool<xem::Transform>, _Ep = std::default_delete<xem::Pool<xem::Transform>>]
+  236 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX23 unique_ptr& operator=(unique_ptr<_Up, _Ep>&& __u) _NOEXCEPT {
+      |                                                                   ^
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:1:
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:6:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:95:17: error: static_cast from 'pointer' (aka 'xem::IPool *') to 'Pool<xem::Transform> *', which are not related by inheritance, is not allowed
+   95 |         return *static_cast<Pool<T>*>(it->second.get());
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:114:48: error: no matching member function for call to 'pool'
+  114 |     template <class T> void remove(Entity e) { pool<T>().remove(e); }
+      |                                                ^~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:79:51: note: in instantiation of function template specialization 'xem::Registry::remove<xem::Transform>' requested here
+   79 |         ct.remove = [](Registry& r, Entity e) { r.remove<T>(e); };
+      |                                                   ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:185:5: note: in instantiation of function template specialization 'xem::ComponentRegistry::reg<xem::Transform>' requested here
+  185 |     reg<Transform>("Transform", "Position, rotation (euler radians) and scale.", {
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:86:33: note: candidate template ignored: substitution failure [with T = xem::Transform]
+   86 |     template <class T> Pool<T>& pool() {
+      |                                 ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:111:16: error: static_cast from 'pointer' (aka 'xem::IPool *') to 'const Pool<xem::Transform> *', which are not related by inheritance, is not allowed
+  111 |         return static_cast<const Pool<T>*>(it->second.get())->get(e);
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:82:28: note: in instantiation of function template specialization 'xem::Registry::get<xem::Transform>' requested here
+   82 |             const T* c = r.get<T>(e);
+      |                            ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:185:5: note: in instantiation of function template specialization 'xem::ComponentRegistry::reg<xem::Transform>' requested here
+  185 |     reg<Transform>("Transform", "Position, rotation (euler radians) and scale.", {
+      |     ^
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:1:
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:6:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:107:50: error: no matching member function for call to 'pool'
+  107 |     template <class T> T* get(Entity e) { return pool<T>().get(e); }
+      |                                                  ^~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:95:22: note: in instantiation of function template specialization 'xem::Registry::get<xem::Transform>' requested here
+   95 |             T* c = r.get<T>(e);
+      |                      ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:185:5: note: in instantiation of function template specialization 'xem::ComponentRegistry::reg<xem::Transform>' requested here
+  185 |     reg<Transform>("Transform", "Position, rotation (euler radians) and scale.", {
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:86:33: note: candidate template ignored: substitution failure [with T = xem::Transform]
+   86 |     template <class T> Pool<T>& pool() {
+      |                                 ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:92:24: error: no viable overloaded '='
+   92 |             pools[key] = std::move(p);
+      |             ~~~~~~~~~~ ^ ~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:104:16: note: in instantiation of function template specialization 'xem::Registry::pool<xem::MeshRenderer>' requested here
+  104 |         return pool<T>().add(e, std::move(value));
+      |                ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:76:33: note: in instantiation of function template specialization 'xem::Registry::add<xem::MeshRenderer>' requested here
+   76 |             if (!r.has<T>(e)) r.add<T>(e);
+      |                                 ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:191:5: note: in instantiation of function template specialization 'xem::ComponentRegistry::reg<xem::MeshRenderer>' requested here
+  191 |     reg<MeshRenderer>("MeshRenderer", "Renders a 3D mesh with a material.", {
+      |     ^
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__memory/unique_ptr.h:226:67: note: candidate function not viable: no known conversion from '__libcpp_remove_reference_t<std::unique_ptr<xem::Pool<xem::MeshRenderer>, std::default_delete<xem::Pool<xem::MeshRenderer>>> &>' (aka 'std::unique_ptr<xem::Pool<xem::MeshRenderer>>') to 'unique_ptr<xem::IPool>' for 1st argument
+  226 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX23 unique_ptr& operator=(unique_ptr&& __u) _NOEXCEPT {
+      |                                                                   ^         ~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__memory/unique_ptr.h:258:67: note: candidate function not viable: no known conversion from '__libcpp_remove_reference_t<std::unique_ptr<xem::Pool<xem::MeshRenderer>, std::default_delete<xem::Pool<xem::MeshRenderer>>> &>' (aka 'std::unique_ptr<xem::Pool<xem::MeshRenderer>>') to 'nullptr_t' (aka 'std::nullptr_t') for 1st argument
+  258 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX23 unique_ptr& operator=(nullptr_t) _NOEXCEPT {
+      |                                                                   ^         ~~~~~~~~~
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__memory/unique_ptr.h:129:38: note: candidate function (the implicit copy assignment operator) not viable: no known conversion from '__libcpp_remove_reference_t<std::unique_ptr<xem::Pool<xem::MeshRenderer>, std::default_delete<xem::Pool<xem::MeshRenderer>>> &>' (aka 'std::unique_ptr<xem::Pool<xem::MeshRenderer>>') to 'const unique_ptr<xem::IPool>' for 1st argument
+  129 | class _LIBCPP_UNIQUE_PTR_TRIVIAL_ABI unique_ptr {
+      |                                      ^~~~~~~~~~
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__memory/unique_ptr.h:236:67: note: candidate template ignored: requirement 'is_convertible<xem::Pool<xem::MeshRenderer> *, xem::IPool *>::value' was not satisfied [with _Up = xem::Pool<xem::MeshRenderer>, _Ep = std::default_delete<xem::Pool<xem::MeshRenderer>>]
+  236 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX23 unique_ptr& operator=(unique_ptr<_Up, _Ep>&& __u) _NOEXCEPT {
+      |                                                                   ^
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:1:
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:6:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:95:17: error: static_cast from 'pointer' (aka 'xem::IPool *') to 'Pool<xem::MeshRenderer> *', which are not related by inheritance, is not allowed
+   95 |         return *static_cast<Pool<T>*>(it->second.get());
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:114:48: error: no matching member function for call to 'pool'
+  114 |     template <class T> void remove(Entity e) { pool<T>().remove(e); }
+      |                                                ^~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:79:51: note: in instantiation of function template specialization 'xem::Registry::remove<xem::MeshRenderer>' requested here
+   79 |         ct.remove = [](Registry& r, Entity e) { r.remove<T>(e); };
+      |                                                   ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:191:5: note: in instantiation of function template specialization 'xem::ComponentRegistry::reg<xem::MeshRenderer>' requested here
+  191 |     reg<MeshRenderer>("MeshRenderer", "Renders a 3D mesh with a material.", {
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:86:33: note: candidate template ignored: substitution failure [with T = xem::MeshRenderer]
+   86 |     template <class T> Pool<T>& pool() {
+      |                                 ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:111:16: error: static_cast from 'pointer' (aka 'xem::IPool *') to 'const Pool<xem::MeshRenderer> *', which are not related by inheritance, is not allowed
+  111 |         return static_cast<const Pool<T>*>(it->second.get())->get(e);
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:82:28: note: in instantiation of function template specialization 'xem::Registry::get<xem::MeshRenderer>' requested here
+   82 |             const T* c = r.get<T>(e);
+      |                            ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:191:5: note: in instantiation of function template specialization 'xem::ComponentRegistry::reg<xem::MeshRenderer>' requested here
+  191 |     reg<MeshRenderer>("MeshRenderer", "Renders a 3D mesh with a material.", {
+      |     ^
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:1:
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:6:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:107:50: error: no matching member function for call to 'pool'
+  107 |     template <class T> T* get(Entity e) { return pool<T>().get(e); }
+      |                                                  ^~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:95:22: note: in instantiation of function template specialization 'xem::Registry::get<xem::MeshRenderer>' requested here
+   95 |             T* c = r.get<T>(e);
+      |                      ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:191:5: note: in instantiation of function template specialization 'xem::ComponentRegistry::reg<xem::MeshRenderer>' requested here
+  191 |     reg<MeshRenderer>("MeshRenderer", "Renders a 3D mesh with a material.", {
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:86:33: note: candidate template ignored: substitution failure [with T = xem::MeshRenderer]
+   86 |     template <class T> Pool<T>& pool() {
+      |                                 ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:92:24: error: no viable overloaded '='
+   92 |             pools[key] = std::move(p);
+      |             ~~~~~~~~~~ ^ ~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:104:16: note: in instantiation of function template specialization 'xem::Registry::pool<xem::SpriteRenderer>' requested here
+  104 |         return pool<T>().add(e, std::move(value));
+      |                ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:76:33: note: in instantiation of function template specialization 'xem::Registry::add<xem::SpriteRenderer>' requested here
+   76 |             if (!r.has<T>(e)) r.add<T>(e);
+      |                                 ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:198:5: note: in instantiation of function template specialization 'xem::ComponentRegistry::reg<xem::SpriteRenderer>' requested here
+  198 |     reg<SpriteRenderer>("SpriteRenderer", "Renders a 2D sprite in world space.", {
+      |     ^
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__memory/unique_ptr.h:226:67: note: candidate function not viable: no known conversion from '__libcpp_remove_reference_t<std::unique_ptr<xem::Pool<xem::SpriteRenderer>, std::default_delete<xem::Pool<xem::SpriteRenderer>>> &>' (aka 'std::unique_ptr<xem::Pool<xem::SpriteRenderer>>') to 'unique_ptr<xem::IPool>' for 1st argument
+  226 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX23 unique_ptr& operator=(unique_ptr&& __u) _NOEXCEPT {
+      |                                                                   ^         ~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__memory/unique_ptr.h:258:67: note: candidate function not viable: no known conversion from '__libcpp_remove_reference_t<std::unique_ptr<xem::Pool<xem::SpriteRenderer>, std::default_delete<xem::Pool<xem::SpriteRenderer>>> &>' (aka 'std::unique_ptr<xem::Pool<xem::SpriteRenderer>>') to 'nullptr_t' (aka 'std::nullptr_t') for 1st argument
+  258 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX23 unique_ptr& operator=(nullptr_t) _NOEXCEPT {
+      |                                                                   ^         ~~~~~~~~~
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__memory/unique_ptr.h:129:38: note: candidate function (the implicit copy assignment operator) not viable: no known conversion from '__libcpp_remove_reference_t<std::unique_ptr<xem::Pool<xem::SpriteRenderer>, std::default_delete<xem::Pool<xem::SpriteRenderer>>> &>' (aka 'std::unique_ptr<xem::Pool<xem::SpriteRenderer>>') to 'const unique_ptr<xem::IPool>' for 1st argument
+  129 | class _LIBCPP_UNIQUE_PTR_TRIVIAL_ABI unique_ptr {
+      |                                      ^~~~~~~~~~
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/__memory/unique_ptr.h:236:67: note: candidate template ignored: requirement 'is_convertible<xem::Pool<xem::SpriteRenderer> *, xem::IPool *>::value' was not satisfied [with _Up = xem::Pool<xem::SpriteRenderer>, _Ep = std::default_delete<xem::Pool<xem::SpriteRenderer>>]
+  236 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX23 unique_ptr& operator=(unique_ptr<_Up, _Ep>&& __u) _NOEXCEPT {
+      |                                                                   ^
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:1:
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:6:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:95:17: error: static_cast from 'pointer' (aka 'xem::IPool *') to 'Pool<xem::SpriteRenderer> *', which are not related by inheritance, is not allowed
+   95 |         return *static_cast<Pool<T>*>(it->second.get());
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:114:48: error: no matching member function for call to 'pool'
+  114 |     template <class T> void remove(Entity e) { pool<T>().remove(e); }
+      |                                                ^~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:79:51: note: in instantiation of function template specialization 'xem::Registry::remove<xem::SpriteRenderer>' requested here
+   79 |         ct.remove = [](Registry& r, Entity e) { r.remove<T>(e); };
+      |                                                   ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:198:5: note: in instantiation of function template specialization 'xem::ComponentRegistry::reg<xem::SpriteRenderer>' requested here
+  198 |     reg<SpriteRenderer>("SpriteRenderer", "Renders a 2D sprite in world space.", {
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:86:33: note: candidate template ignored: substitution failure [with T = xem::SpriteRenderer]
+   86 |     template <class T> Pool<T>& pool() {
+      |                                 ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:111:16: error: static_cast from 'pointer' (aka 'xem::IPool *') to 'const Pool<xem::SpriteRenderer> *', which are not related by inheritance, is not allowed
+  111 |         return static_cast<const Pool<T>*>(it->second.get())->get(e);
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:82:28: note: in instantiation of function template specialization 'xem::Registry::get<xem::SpriteRenderer>' requested here
+   82 |             const T* c = r.get<T>(e);
+      |                            ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:198:5: note: in instantiation of function template specialization 'xem::ComponentRegistry::reg<xem::SpriteRenderer>' requested here
+  198 |     reg<SpriteRenderer>("SpriteRenderer", "Renders a 2D sprite in world space.", {
+      |     ^
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:1:
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:6:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:107:50: error: no matching member function for call to 'pool'
+  107 |     template <class T> T* get(Entity e) { return pool<T>().get(e); }
+      |                                                  ^~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.h:95:22: note: in instantiation of function template specialization 'xem::Registry::get<xem::SpriteRenderer>' requested here
+   95 |             T* c = r.get<T>(e);
+      |                      ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/ComponentRegistry.cpp:198:5: note: in instantiation of function template specialization 'xem::ComponentRegistry::reg<xem::SpriteRenderer>' requested here
+  198 |     reg<SpriteRenderer>("SpriteRenderer", "Renders a 2D sprite in world space.", {
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:86:33: note: candidate template ignored: substitution failure [with T = xem::SpriteRenderer]
+   86 |     template <class T> Pool<T>& pool() {
+      |                                 ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated.
+ninja: build stopped: subcommand failed.

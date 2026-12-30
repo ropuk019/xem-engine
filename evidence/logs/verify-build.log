@@ -1,0 +1,79 @@
+[0/2] Re-checking globbed directories...
+[1/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lauxlib.c.o
+[2/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lbaselib.c.o
+[3/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lapi.c.o
+[4/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lcorolib.c.o
+[5/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lctype.c.o
+[6/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ldblib.c.o
+[7/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lcode.c.o
+[8/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ldebug.c.o
+[9/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ldo.c.o
+[10/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ldump.c.o
+[11/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lfunc.c.o
+[12/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/linit.c.o
+[13/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/liolib.c.o
+[14/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lgc.c.o
+[15/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/llex.c.o
+[16/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lmathlib.c.o
+[17/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lmem.c.o
+[18/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/loadlib.c.o
+[19/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lopcodes.c.o
+[20/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lobject.c.o
+[21/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/loslib.c.o
+[22/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lstate.c.o
+[23/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lstring.c.o
+[24/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lparser.c.o
+[25/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lstrlib.c.o
+[26/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ltable.c.o
+[27/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ltablib.c.o
+[28/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/ltm.c.o
+[29/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lutf8lib.c.o
+[30/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lundump.c.o
+[31/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lzio.c.o
+[32/74] Building C object CMakeFiles/xem_lua.dir/third_party/lua/src/lvm.c.o
+[33/74] Linking C static library libxem_lua.a
+[34/74] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/AgentServer.cpp.o
+[35/74] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Cli.cpp.o
+[36/74] Building CXX object CMakeFiles/xem_engine.dir/engine/ai/BehaviorTree.cpp.o
+[37/74] Building CXX object CMakeFiles/xem_engine.dir/engine/anim/Anim.cpp.o
+[38/74] Building CXX object CMakeFiles/xem_engine.dir/engine/audio/Audio.cpp.o
+[39/74] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Tools.cpp.o
+[40/74] Building CXX object CMakeFiles/xem_engine.dir/engine/core/Fs.cpp.o
+[41/74] Building CXX object CMakeFiles/xem_engine.dir/engine/core/Json.cpp.o
+[42/74] Building CXX object CMakeFiles/xem_engine.dir/engine/core/Log.cpp.o
+[43/74] Building CXX object CMakeFiles/xem_engine.dir/engine/diagnostics/Diagnostics.cpp.o
+[44/74] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/Registry.cpp.o
+[45/74] Building CXX object CMakeFiles/xem_engine.dir/engine/editor/EmbeddedAssets.cpp.o
+[46/74] Building CXX object CMakeFiles/xem_engine.dir/engine/nav/Nav.cpp.o
+[47/74] Building CXX object CMakeFiles/xem_engine.dir/engine/net/Net.cpp.o
+[48/74] Building CXX object CMakeFiles/xem_engine.dir/engine/physics/Physics.cpp.o
+[49/74] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/ComponentRegistry.cpp.o
+[50/74] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Image.cpp.o
+[51/74] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Rasterizer.cpp.o
+[52/74] Building CXX object CMakeFiles/xem_engine.dir/engine/render/RenderAssets.cpp.o
+[53/74] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Renderer.cpp.o
+[54/74] Building CXX object CMakeFiles/xem_engine.dir/engine/render/TextDraw.cpp.o
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/render/TextDraw.cpp:4:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb/stb_easy_font.h:195:13: warning: unused function 'stb_easy_font_spacing' [-Wunused-function]
+  195 | static void stb_easy_font_spacing(float spacing)
+      |             ^~~~~~~~~~~~~~~~~~~~~
+1 warning generated.
+[55/74] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/BuildExport.cpp.o
+[56/74] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o
+[57/74] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Playtest.cpp.o
+[58/74] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/ScriptBindings.cpp.o
+[59/74] Building CXX object CMakeFiles/xem_engine.dir/engine/scene/Manifest.cpp.o
+[60/74] Building CXX object CMakeFiles/xem_engine.dir/engine/scripting/LuaEngine.cpp.o
+[61/74] Building CXX object CMakeFiles/xem_engine.dir/engine/scene/Scene.cpp.o
+[62/74] Building CXX object CMakeFiles/xem_engine.dir/engine/ui/UIRenderer.cpp.o
+[63/74] Building CXX object CMakeFiles/xem.dir/cli/main.cpp.o
+[64/74] Building CXX object CMakeFiles/xem_engine.dir/engine/worldgen/WorldGen.cpp.o
+[65/74] Linking CXX static library libxem_engine.a
+[66/74] Building CXX object CMakeFiles/xem_tests.dir/tests/integration/IntegrationTests.cpp.o
+[67/74] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o
+[68/74] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/SystemsTests.cpp.o
+[69/74] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/main.cpp.o
+[70/74] Linking CXX executable bin/xem
+[71/74] Linking CXX executable bin/xem_tests
+[72/74] Building CXX object CMakeFiles/xem_bench.dir/tests/performance/bench_main.cpp.o
+[73/74] Linking CXX executable bin/xem_bench

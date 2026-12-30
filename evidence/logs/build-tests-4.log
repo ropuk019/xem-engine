@@ -1,0 +1,30 @@
+[0/2] Re-checking globbed directories...
+[1/26] Building CXX object CMakeFiles/xem_engine.dir/engine/anim/Anim.cpp.o
+[2/26] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/AgentServer.cpp.o
+[3/26] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Cli.cpp.o
+[4/26] Building CXX object CMakeFiles/xem_engine.dir/engine/nav/Nav.cpp.o
+[5/26] Building CXX object CMakeFiles/xem_engine.dir/engine/diagnostics/Diagnostics.cpp.o
+[6/26] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Tools.cpp.o
+[7/26] Building CXX object CMakeFiles/xem_engine.dir/engine/physics/Physics.cpp.o
+[8/26] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Renderer.cpp.o
+[9/26] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/BuildExport.cpp.o
+[10/26] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Playtest.cpp.o
+[11/26] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o
+[12/26] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/ScriptBindings.cpp.o
+[13/26] Building CXX object CMakeFiles/xem_engine.dir/engine/ui/UIRenderer.cpp.o
+[14/26] Building CXX object CMakeFiles/xem_engine.dir/engine/scene/Scene.cpp.o
+[15/26] Building CXX object CMakeFiles/xem_tests.dir/tests/integration/IntegrationTests.cpp.o
+[16/26] Building CXX object CMakeFiles/xem_engine.dir/engine/worldgen/WorldGen.cpp.o
+[17/26] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/ComponentRegistry.cpp.o
+[18/26] Linking CXX static library libxem_engine.a
+[19/26] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/main.cpp.o
+[20/26] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o
+[21/26] Linking CXX executable bin/xem
+FAILED: [code=1] bin/xem 
+: && /data/user/0/ai.antigem/files/usr/bin/c++ -O3 -DNDEBUG -Xlinker --dependency-file=CMakeFiles/xem.dir/link.d CMakeFiles/xem.dir/cli/main.cpp.o -o bin/xem  libxem_engine.a  libxem_lua.a  -lpthread  -ldl  -lm && :
+PLEASE submit a bug report to https://github.com/llvm/llvm-project/issues/ and include the crash backtrace.
+c++: error: unable to execute command: Segmentation fault (core dumped)
+c++: error: linker command failed due to signal (use -v to see invocation)
+[22/26] Building CXX object CMakeFiles/xem_bench.dir/tests/performance/bench_main.cpp.o
+[23/26] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/SystemsTests.cpp.o
+ninja: build stopped: subcommand failed.

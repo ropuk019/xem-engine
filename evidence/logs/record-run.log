@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "frames_run": 1800,
+  "assertions_passed": 0,
+  "assertions_failed": 0,
+  "screenshots": [],
+  "report_dir": "evidence/recordings",
+  "audio": "evidence/recordings/gameplay-audio.wav"
+}

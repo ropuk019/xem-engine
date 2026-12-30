@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "frames_run": 762,
+  "assertions_passed": 1,
+  "assertions_failed": 0,
+  "screenshots": [
+    {
+      "frame": 120,
+      "path": "evidence/test-runs/survival/bot_start.png"
+    },
+    {
+      "frame": 600,
+      "path": "evidence/test-runs/survival/bot_mid.png"
+    }
+  ],
+  "report_dir": "evidence/test-runs/survival",
+  "audio": "evidence/test-runs/survival/gameplay-audio.wav"
+}

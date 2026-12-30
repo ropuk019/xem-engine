@@ -1,0 +1,19 @@
+PASS project_agent_scene_and_play_lifecycle
+PASS playtest_scenario_records_frame
+PASS validator_detects_broken_script_and_missing_asset
+PASS math_vectors_and_matrices
+PASS json_parse_dump_and_errors
+PASS ecs_components_hierarchy_and_queries
+PASS scene_serialization_and_transforms
+PASS deterministic_rng_and_noise
+PASS input_actions_and_edges
+PASS audio_synthesis_mixing_and_wav_round_trip
+PASS physics_dynamic_body_lands
+PASS character_controller_moves_and_jumps
+PASS physics_raycast_and_2d
+PASS nav_astar_finds_detour
+PASS animation_and_state_machine
+PASS lua_sandbox_limits
+PASS renderer_draws_scene_geometry
+PASS worldgen_deterministic
+18/18 tests passed, 0 assertion failure(s)

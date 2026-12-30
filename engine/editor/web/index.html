@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XEM Engine Editor</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand"><span class="logo">XEM</span><span id="projectName">XEM Engine</span></div>
+  <div class="top-actions">
+    <button id="btnPlay" class="primary">▶ Play</button>
+    <button id="btnStop" disabled>■ Stop</button>
+    <button id="btnRefreshFrame">Refresh frame</button>
+    <button id="btnSave">Save scene</button>
+    <span id="playState" class="state">edit mode</span>
+  </div>
+</header>
+
+<main id="workspace">
+  <aside id="leftPanel" class="panel">
+    <div class="panel-head">Scene hierarchy <span id="entityCount"></span></div>
+    <div id="hierarchy" class="scroll"></div>
+    <div class="row">
+      <input id="newEntityName" placeholder="New entity name" value="Entity">
+      <button id="btnCreateEntity">Create</button>
+      <button id="btnDeleteEntity">Delete</button>
+    </div>
+    <div class="panel-head">Project</div>
+    <pre id="projectInfo" class="scroll small"></pre>
+  </aside>
+
+  <section id="centerPanel">
+    <div id="viewportWrap" class="panel">
+      <div class="panel-head">Viewport <span id="viewportHint">polls live while playing</span></div>
+      <img id="frame" alt="engine viewport">
+    </div>
+    <div id="bottomPanel" class="panel">
+      <div class="tabs">
+        <button class="tab active" data-tab="agent">Agent console</button>
+        <button class="tab" data-tab="diagnostics">Diagnostics</button>
+        <button class="tab" data-tab="assets">Assets</button>
+        <button class="tab" data-tab="tests">Tests &amp; export</button>
+      </div>
+      <div id="tab-agent" class="tabpage">
+        <textarea id="agentInput" spellcheck="false">{"tool":"scene.inspect","params":{}}</textarea>
+        <div class="row">
+          <button id="btnAgentRun" class="primary">Run tool</button>
+          <button id="btnAgentList">List tools</button>
+          <span class="hint">JSON-RPC tools — same API as CLI/agent SDK</span>
+        </div>
+        <pre id="agentOutput" class="scroll output"></pre>
+      </div>
+      <div id="tab-diagnostics" class="tabpage hidden">
+        <div class="row"><button id="btnValidate" class="primary">Validate project</button><span id="diagSummary" class="hint"></span></div>
+        <pre id="diagOutput" class="scroll output"></pre>
+      </div>
+      <div id="tab-assets" class="tabpage hidden">
+        <div class="row"><button id="btnAssets" class="primary">Refresh assets</button></div>
+        <pre id="assetOutput" class="scroll output"></pre>
+      </div>
+      <div id="tab-tests" class="tabpage hidden">
+        <div class="row">
+          <button id="btnRunTests" class="primary">Run all tests</button>
+          <button id="btnExport">Export runtime package</button>
+          <button id="btnTelemetry">Telemetry</button>
+        </div>
+        <pre id="testOutput" class="scroll output"></pre>
+      </div>
+    </div>
+  </section>
+
+  <aside id="rightPanel" class="panel">
+    <div class="panel-head">Inspector</div>
+    <div id="inspector" class="scroll">
+      <p class="hint">Select an entity in the hierarchy.</p>
+    </div>
+    <div class="panel-head">Add component</div>
+    <div class="row">
+      <select id="componentSelect"></select>
+      <button id="btnAddComponent">Add</button>
+    </div>
+    <div class="panel-head">Telemetry</div>
+    <pre id="telemetry" class="small">—</pre>
+  </aside>
+</main>
+
+<footer id="statusbar">
+  <span id="status">ready</span>
+  <span id="stats"></span>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

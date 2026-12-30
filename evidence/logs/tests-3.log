@@ -1,0 +1,25 @@
+PASS project_agent_scene_and_play_lifecycle
+PASS playtest_scenario_records_frame
+PASS validator_detects_broken_script_and_missing_asset
+PASS math_vectors_and_matrices
+PASS json_parse_dump_and_errors
+PASS ecs_components_hierarchy_and_queries
+PASS scene_serialization_and_transforms
+PASS deterministic_rng_and_noise
+PASS input_actions_and_edges
+PASS audio_synthesis_mixing_and_wav_round_trip
+FAIL [physics_dynamic_body_lands] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:29: p.y>.35f && p.y<.75f
+FAIL [character_controller_moves_and_jumps] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:44: p.x>1.5f
+FAIL [character_controller_moves_and_jumps] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:47: s.registry.get<Transform>(player)->position.y>0.05f
+FAIL [physics_raycast_and_2d] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:70: bt->position.y>.3f && bt->position.y<.8f
+FAIL [nav_astar_finds_detour] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:78: path.size()>=4
+FAIL [nav_astar_finds_detour] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:80: ::xemtest::near((path.back().x), (10.5f))
+FAIL [nav_astar_finds_detour] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:81: ::xemtest::near((path.back().z), (5.5f))
+FAIL [nav_astar_finds_detour] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:82: !nav.isBlockedCell((int)std::floor(p.x-nav.origin.x),(int)std::floor(p.z-nav.origin.z))
+FAIL [nav_astar_finds_detour] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:85: blocked.empty()
+PASS animation_and_state_machine
+PASS lua_sandbox_limits
+FAIL [renderer_draws_scene_geometry] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:137: renderer.stats.drawCalls>0
+FAIL [renderer_draws_scene_geometry] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:138: renderer.stats.triangles>=12
+PASS worldgen_deterministic
+13/18 tests passed, 11 assertion failure(s)

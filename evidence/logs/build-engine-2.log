@@ -1,0 +1,17 @@
+[0/2] Re-checking globbed directories...
+[1/12] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/Registry.cpp.o
+[2/12] Building CXX object CMakeFiles/xem_engine.dir/engine/core/Json.cpp.o
+[3/12] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Rasterizer.cpp.o
+FAILED: [code=1] CMakeFiles/xem_engine.dir/engine/render/Rasterizer.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIC -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_engine.dir/engine/render/Rasterizer.cpp.o -MF CMakeFiles/xem_engine.dir/engine/render/Rasterizer.cpp.o.d -o CMakeFiles/xem_engine.dir/engine/render/Rasterizer.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/render/Rasterizer.cpp
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/render/Rasterizer.cpp:144:33: error: member reference type 'float' is not a pointer
+  144 |             if (depth >= depth->at(x, y)) continue;
+      |                          ~~~~~  ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/render/Rasterizer.cpp:169:24: error: member reference type 'float' is not a pointer
+  169 |                 depth->set(x, y, depth);
+      |                 ~~~~~  ^
+2 errors generated.
+[4/12] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Image.cpp.o
+[5/12] Building CXX object CMakeFiles/xem_engine.dir/engine/render/RenderAssets.cpp.o
+[6/12] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/ComponentRegistry.cpp.o
+ninja: build stopped: subcommand failed.

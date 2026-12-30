@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain
+        run: sudo apt-get update && sudo apt-get install -y cmake ninja-build g++ python3 zip
+      - name: Configure
+        run: cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build -j2
+      - name: Tests
+        run: ./build/bin/xem_tests
+      - name: Benchmarks (smoke)
+        run: timeout 600 ./build/bin/xem_bench
+      - name: Validate demo
+        run: ./build/bin/xem validate demos/xem-survival
+      - name: Headless demo run
+        run: ./build/bin/xem run demos/xem-survival --frames 300 --bot survival --out ci-out
+      - name: Package sizes
+        run: ls -lh build/bin/xem && du -sh build
+
+  windows:
+    # Best-effort: the Windows build is not yet verified upstream; this job
+    # exists to surface the first errors. It is allowed to fail initially.
+    continue-on-error: true
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S . -B build -DXEM_BUILD_TESTS=ON -DXEM_BUILD_BENCH=OFF
+      - name: Build
+        run: cmake --build build --config Release -j2
+      - name: Tests
+        run: build\bin\Release\xem_tests.exe

@@ -1,0 +1,15 @@
+[0/2] Re-checking globbed directories...
+[1/5] Building CXX object CMakeFiles/xem_engine.dir/engine/scripting/LuaEngine.cpp.o
+[2/5] Building CXX object CMakeFiles/xem_engine.dir/engine/worldgen/WorldGen.cpp.o
+FAILED: [code=1] CMakeFiles/xem_engine.dir/engine/worldgen/WorldGen.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIC -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_engine.dir/engine/worldgen/WorldGen.cpp.o -MF CMakeFiles/xem_engine.dir/engine/worldgen/WorldGen.cpp.o.d -o CMakeFiles/xem_engine.dir/engine/worldgen/WorldGen.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/worldgen/WorldGen.cpp
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/worldgen/WorldGen.cpp:1:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/worldgen/WorldGen.h:44:12: error: unknown type name 'Mesh'
+   44 |     static Mesh buildTerrainMesh(int resolution, float size, float maxHeight, u64 seed);
+      |            ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/worldgen/WorldGen.cpp:274:36: error: call to non-static member function without an object argument
+  274 |     Mesh terrain = WorldGenerator::buildTerrainMesh(33, cfg.area, 5.0f, cfg.seed);
+      |                    ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+2 errors generated.
+[3/5] Building CXX object CMakeFiles/xem_engine.dir/engine/diagnostics/Diagnostics.cpp.o
+ninja: build stopped: subcommand failed.

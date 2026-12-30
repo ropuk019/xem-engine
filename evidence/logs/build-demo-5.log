@@ -1,0 +1,12 @@
+Created XEM project 'XEMSurvival' at /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival
+  next: xem serve /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival   (editor)
+        xem run /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival --frames 300
+Generated 9 WAV clips and 10 materials in /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival/assets
+Validating /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival
+[info] XEM-OK validator: Validation passed for 'XEMSurvival': 1 scene(s).
+0 error(s), 0 warning(s)
++ /data/user/0/ai.antigem/files/home/projects/xem-engine/build/bin/xem new XEMSurvival --dir /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival
++ /data/user/0/ai.antigem/files/home/projects/xem-engine/build/bin/xem make-assets /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival
+world: {'id': 5, 'entities': 99, 'roots': 49, 'terrain_mesh': '', 'spawn_points': ['gen_PlayerSpawn', 'gen_EnemySpawn_0', 'gen_EnemySpawn_1', 'gen_EnemySpawn_2', 'gen_EnemySpawn_3'], 'mode': 'field', 'seed': 20261230, 'success': True, 'operation': 'world.generate'}
++ /data/user/0/ai.antigem/files/home/projects/xem-engine/build/bin/xem validate /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival
+Demo built at /data/user/0/ai.antigem/files/home/projects/xem-engine/demos/xem-survival

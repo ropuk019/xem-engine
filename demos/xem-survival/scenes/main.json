@@ -1,0 +1,6893 @@
+{
+  "format": "xem-scene",
+  "version": 1,
+  "name": "Main",
+  "settings": {
+    "gravity": [
+      0,
+      -14,
+      0
+    ],
+    "ambient": [
+      0.3,
+      0.32,
+      0.4
+    ],
+    "fog": {
+      "enabled": true,
+      "color": [
+        0.62,
+        0.7,
+        0.82
+      ],
+      "start": 35,
+      "end": 110
+    },
+    "animations": [
+      {
+        "name": "player_idle",
+        "length": 1.6,
+        "loop": true,
+        "tracks": [
+          {
+            "target": "PlayerBody",
+            "property": "position",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0,
+                  0.98,
+                  0
+                ]
+              },
+              {
+                "t": 0.8,
+                "v": [
+                  0,
+                  1.01,
+                  0
+                ]
+              },
+              {
+                "t": 1.6,
+                "v": [
+                  0,
+                  0.98,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "target": "PlayerArmL",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0,
+                  0,
+                  0.08
+                ]
+              },
+              {
+                "t": 0.8,
+                "v": [
+                  0.12,
+                  0,
+                  0.08
+                ]
+              },
+              {
+                "t": 1.6,
+                "v": [
+                  0,
+                  0,
+                  0.08
+                ]
+              }
+            ]
+          },
+          {
+            "target": "PlayerArmR",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0,
+                  0,
+                  -0.08
+                ]
+              },
+              {
+                "t": 0.8,
+                "v": [
+                  -0.12,
+                  0,
+                  -0.08
+                ]
+              },
+              {
+                "t": 1.6,
+                "v": [
+                  0,
+                  0,
+                  -0.08
+                ]
+              }
+            ]
+          }
+        ],
+        "events": []
+      },
+      {
+        "name": "player_walk",
+        "length": 1.0,
+        "loop": true,
+        "tracks": [
+          {
+            "target": "PlayerArmL",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0.85,
+                  0,
+                  0.08
+                ]
+              },
+              {
+                "t": 0.5,
+                "v": [
+                  -0.85,
+                  0,
+                  0.08
+                ]
+              },
+              {
+                "t": 1,
+                "v": [
+                  0.85,
+                  0,
+                  0.08
+                ]
+              }
+            ]
+          },
+          {
+            "target": "PlayerArmR",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  -0.85,
+                  0,
+                  -0.08
+                ]
+              },
+              {
+                "t": 0.5,
+                "v": [
+                  0.85,
+                  0,
+                  -0.08
+                ]
+              },
+              {
+                "t": 1,
+                "v": [
+                  -0.85,
+                  0,
+                  -0.08
+                ]
+              }
+            ]
+          },
+          {
+            "target": "PlayerLegL",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  -0.68,
+                  0,
+                  0
+                ]
+              },
+              {
+                "t": 0.5,
+                "v": [
+                  0.68,
+                  0,
+                  0
+                ]
+              },
+              {
+                "t": 1,
+                "v": [
+                  -0.68,
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "target": "PlayerLegR",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0.68,
+                  0,
+                  0
+                ]
+              },
+              {
+                "t": 0.5,
+                "v": [
+                  -0.68,
+                  0,
+                  0
+                ]
+              },
+              {
+                "t": 1,
+                "v": [
+                  0.68,
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "target": "PlayerBody",
+            "property": "position",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0,
+                  0.98,
+                  0
+                ]
+              },
+              {
+                "t": 0.25,
+                "v": [
+                  0,
+                  1.04,
+                  0
+                ]
+              },
+              {
+                "t": 0.5,
+                "v": [
+                  0,
+                  0.98,
+                  0
+                ]
+              },
+              {
+                "t": 0.75,
+                "v": [
+                  0,
+                  1.04,
+                  0
+                ]
+              },
+              {
+                "t": 1,
+                "v": [
+                  0,
+                  0.98,
+                  0
+                ]
+              }
+            ]
+          }
+        ],
+        "events": [
+          {
+            "t": 0.5,
+            "name": "step"
+          }
+        ]
+      },
+      {
+        "name": "player_attack",
+        "length": 0.45,
+        "loop": false,
+        "tracks": [
+          {
+            "target": "PlayerArmR",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0,
+                  0,
+                  -0.08
+                ]
+              },
+              {
+                "t": 0.16,
+                "v": [
+                  -2.1,
+                  0,
+                  -0.2
+                ]
+              },
+              {
+                "t": 0.45,
+                "v": [
+                  0,
+                  0,
+                  -0.08
+                ]
+              }
+            ]
+          },
+          {
+            "target": "PlayerBody",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "t": 0.16,
+                "v": [
+                  0,
+                  -0.35,
+                  0
+                ]
+              },
+              {
+                "t": 0.45,
+                "v": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        ],
+        "events": [
+          {
+            "t": 0.16,
+            "name": "swing"
+          }
+        ]
+      },
+      {
+        "name": "enemy_walk",
+        "length": 1.1,
+        "loop": true,
+        "tracks": [
+          {
+            "target": "Enemy1ArmL",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0.7,
+                  0,
+                  0.08
+                ]
+              },
+              {
+                "t": 0.5,
+                "v": [
+                  -0.7,
+                  0,
+                  0.08
+                ]
+              },
+              {
+                "t": 1,
+                "v": [
+                  0.7,
+                  0,
+                  0.08
+                ]
+              }
+            ]
+          },
+          {
+            "target": "Enemy1ArmR",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  -0.7,
+                  0,
+                  -0.08
+                ]
+              },
+              {
+                "t": 0.5,
+                "v": [
+                  0.7,
+                  0,
+                  -0.08
+                ]
+              },
+              {
+                "t": 1,
+                "v": [
+                  -0.7,
+                  0,
+                  -0.08
+                ]
+              }
+            ]
+          },
+          {
+            "target": "Enemy1LegL",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  -0.5599999999999999,
+                  0,
+                  0
+                ]
+              },
+              {
+                "t": 0.5,
+                "v": [
+                  0.5599999999999999,
+                  0,
+                  0
+                ]
+              },
+              {
+                "t": 1,
+                "v": [
+                  -0.5599999999999999,
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "target": "Enemy1LegR",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0.5599999999999999,
+                  0,
+                  0
+                ]
+              },
+              {
+                "t": 0.5,
+                "v": [
+                  -0.5599999999999999,
+                  0,
+                  0
+                ]
+              },
+              {
+                "t": 1,
+                "v": [
+                  0.5599999999999999,
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "target": "Enemy1Body",
+            "property": "position",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0,
+                  0.98,
+                  0
+                ]
+              },
+              {
+                "t": 0.25,
+                "v": [
+                  0,
+                  1.04,
+                  0
+                ]
+              },
+              {
+                "t": 0.5,
+                "v": [
+                  0,
+                  0.98,
+                  0
+                ]
+              },
+              {
+                "t": 0.75,
+                "v": [
+                  0,
+                  1.04,
+                  0
+                ]
+              },
+              {
+                "t": 1,
+                "v": [
+                  0,
+                  0.98,
+                  0
+                ]
+              }
+            ]
+          }
+        ],
+        "events": []
+      },
+      {
+        "name": "enemy_attack",
+        "length": 0.5,
+        "loop": false,
+        "tracks": [
+          {
+            "target": "Enemy1ArmR",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0,
+                  0,
+                  -0.08
+                ]
+              },
+              {
+                "t": 0.18,
+                "v": [
+                  -1.9,
+                  0,
+                  -0.2
+                ]
+              },
+              {
+                "t": 0.5,
+                "v": [
+                  0,
+                  0,
+                  -0.08
+                ]
+              }
+            ]
+          }
+        ],
+        "events": [
+          {
+            "t": 0.18,
+            "name": "swing"
+          }
+        ]
+      },
+      {
+        "name": "enemy_die",
+        "length": 0.8,
+        "loop": false,
+        "tracks": [
+          {
+            "target": "Enemy1Body",
+            "property": "rotation",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "t": 0.8,
+                "v": [
+                  0,
+                  0,
+                  1.45
+                ]
+              }
+            ]
+          },
+          {
+            "target": "Enemy1Body",
+            "property": "position",
+            "keys": [
+              {
+                "t": 0,
+                "v": [
+                  0,
+                  0.98,
+                  0
+                ]
+              },
+              {
+                "t": 0.8,
+                "v": [
+                  0,
+                  0.45,
+                  0
+                ]
+              }
+            ]
+          }
+        ],
+        "events": []
+      }
+    ],
+    "day_cycle_seconds": 120
+  },
+  "entities": [
+    {
+      "id": 5,
+      "name": "gen_Ground",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "ground",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            -0.5,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            44,
+            1,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "gen_Wall_0",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "stone",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            1.5,
+            -22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            45,
+            3,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "gen_Wall_1",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "stone",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            1.5,
+            22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            45,
+            3,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "gen_Wall_2",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "stone",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -22,
+            1.5,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            3,
+            45
+          ]
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "gen_Wall_3",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "stone",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            22,
+            1.5,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            3,
+            45
+          ]
+        }
+      }
+    },
+    {
+      "id": 10,
+      "name": "gen_Campfire",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            11,
+            12
+          ]
+        },
+        "Light": {
+          "type": 1,
+          "color": [
+            1,
+            0.55000001,
+            0.2
+          ],
+          "intensity": 2.2,
+          "range": 14,
+          "spotAngle": 35,
+          "castShadow": false
+        },
+        "ParticleEmitter": {
+          "emitting": true,
+          "maxParticles": 50,
+          "rate": 22,
+          "lifetime": 0.80000001,
+          "velocity": [
+            0,
+            2.4000001,
+            0
+          ],
+          "velocityRandom": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "colorStart": [
+            1,
+            0.80000001,
+            0.25,
+            0.94999999
+          ],
+          "colorEnd": [
+            0.80000001,
+            0.15000001,
+            0.02,
+            0
+          ],
+          "sizeStart": 0.28,
+          "sizeEnd": 0.050000001
+        },
+        "Transform": {
+          "position": [
+            2.5,
+            0,
+            -1.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 11,
+      "name": "LogA",
+      "components": {
+        "Hierarchy": {
+          "parent": 10,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.15000001,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.34999999,
+            0.30000001,
+            0.34999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 12,
+      "name": "LogB",
+      "components": {
+        "Hierarchy": {
+          "parent": 10,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.15000001,
+            0
+          ],
+          "rotation": [
+            0,
+            1.5707964,
+            0
+          ],
+          "scale": [
+            0.34999999,
+            0.30000001,
+            0.34999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 13,
+      "name": "gen_Tree_0",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.4074702,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.4074702,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            14,
+            15,
+            16
+          ]
+        },
+        "Transform": {
+          "position": [
+            13.932037,
+            0,
+            -2.5031028
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 14,
+      "name": "Tree_0_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 13,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.98522913,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            1.9704583,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 15,
+      "name": "Tree_0_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 13,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.3926995,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 16,
+      "name": "Tree_0_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 13,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.9556873,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 17,
+      "name": "gen_Tree_1",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.7498749,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.7498749,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            18,
+            19,
+            20
+          ]
+        },
+        "Transform": {
+          "position": [
+            9.899519,
+            0,
+            10.744859
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 18,
+      "name": "Tree_1_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 17,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            1.2249124,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            2.4498248,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 19,
+      "name": "Tree_1_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 17,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.9747875,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 20,
+      "name": "Tree_1_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 17,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            3.6747372,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 21,
+      "name": "gen_Tree_2",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.4109282,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.4109282,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            22,
+            23,
+            24
+          ]
+        },
+        "Transform": {
+          "position": [
+            2.9331326,
+            0,
+            -5.3667336
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 22,
+      "name": "Tree_2_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 21,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.98764974,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            1.9752995,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 23,
+      "name": "Tree_2_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 21,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.3985782,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 24,
+      "name": "Tree_2_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 21,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.9629493,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 25,
+      "name": "gen_Tree_3",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.5240901,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.5240901,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            26,
+            27,
+            28
+          ]
+        },
+        "Transform": {
+          "position": [
+            8.3708153,
+            0,
+            -16.690889
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 26,
+      "name": "Tree_3_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 25,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            1.0668631,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            2.1337261,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 27,
+      "name": "Tree_3_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 25,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.5909531,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 28,
+      "name": "Tree_3_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 25,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            3.2005889,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 29,
+      "name": "gen_Tree_4",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            2.0092804,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            2.0092804,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            30,
+            31,
+            32
+          ]
+        },
+        "Transform": {
+          "position": [
+            5.2922482,
+            0,
+            3.5067222
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 30,
+      "name": "Tree_4_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 29,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            1.4064963,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            2.8129926,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 31,
+      "name": "Tree_4_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 29,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            3.415777,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 32,
+      "name": "Tree_4_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 29,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            4.2194886,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 33,
+      "name": "gen_Tree_5",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.5466367,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.5466367,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            34,
+            35,
+            36
+          ]
+        },
+        "Transform": {
+          "position": [
+            1.7249944,
+            0,
+            -7.2350631
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 34,
+      "name": "Tree_5_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 33,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            1.0826457,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            2.1652913,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 35,
+      "name": "Tree_5_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 33,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.6292825,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 36,
+      "name": "Tree_5_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 33,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            3.247937,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 37,
+      "name": "gen_Tree_6",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.6304871,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.6304871,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            38,
+            39,
+            40
+          ]
+        },
+        "Transform": {
+          "position": [
+            0.99408495,
+            0,
+            -9.212822
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 38,
+      "name": "Tree_6_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 37,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            1.141341,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            2.2826819,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 39,
+      "name": "Tree_6_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 37,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.7718282,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 40,
+      "name": "Tree_6_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 37,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            3.4240227,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 41,
+      "name": "gen_Tree_7",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.8846132,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.8846132,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            42,
+            43,
+            44
+          ]
+        },
+        "Transform": {
+          "position": [
+            -18.293793,
+            0,
+            -11.538178
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 42,
+      "name": "Tree_7_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 41,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            1.3192292,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            2.6384585,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 43,
+      "name": "Tree_7_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 41,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            3.2038424,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 44,
+      "name": "Tree_7_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 41,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            3.9576874,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 45,
+      "name": "gen_Tree_8",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.3781134,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.3781134,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            46,
+            47,
+            48
+          ]
+        },
+        "Transform": {
+          "position": [
+            -14.67512,
+            0,
+            -4.8615265
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 46,
+      "name": "Tree_8_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 45,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.96467936,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            1.9293587,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 47,
+      "name": "Tree_8_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 45,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.3427927,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 48,
+      "name": "Tree_8_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 45,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.894038,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 49,
+      "name": "gen_Tree_9",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.6790826,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.6790826,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            50,
+            51,
+            52
+          ]
+        },
+        "Transform": {
+          "position": [
+            -4.8841929,
+            0,
+            9.9642076
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 50,
+      "name": "Tree_9_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 49,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            1.1753578,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            2.3507156,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 51,
+      "name": "Tree_9_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 49,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.8544405,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 52,
+      "name": "Tree_9_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 49,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            3.5260735,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 53,
+      "name": "gen_Tree_10",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.4930634,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.4930634,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            54,
+            55,
+            56
+          ]
+        },
+        "Transform": {
+          "position": [
+            9.5038757,
+            0,
+            12.404995
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 54,
+      "name": "Tree_10_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 53,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            1.0451444,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            2.0902889,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 55,
+      "name": "Tree_10_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 53,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.538208,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 56,
+      "name": "Tree_10_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 53,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            3.1354332,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 57,
+      "name": "gen_Tree_11",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.903567,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.903567,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            58,
+            59,
+            60
+          ]
+        },
+        "Transform": {
+          "position": [
+            -18.313366,
+            0,
+            -15.960868
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 58,
+      "name": "Tree_11_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 57,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            1.3324969,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            2.6649938,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 59,
+      "name": "Tree_11_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 57,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            3.236064,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 60,
+      "name": "Tree_11_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 57,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            3.9974904,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 61,
+      "name": "gen_Tree_12",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.3873785,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.3873785,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            62,
+            63,
+            64
+          ]
+        },
+        "Transform": {
+          "position": [
+            16.246422,
+            0,
+            -12.320759
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 62,
+      "name": "Tree_12_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 61,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.97116488,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            1.9423298,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 63,
+      "name": "Tree_12_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 61,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.3585434,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 64,
+      "name": "Tree_12_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 61,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.9134946,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 65,
+      "name": "gen_Tree_13",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.3654497,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.3654497,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            66,
+            67,
+            68
+          ]
+        },
+        "Transform": {
+          "position": [
+            8.9782648,
+            0,
+            -1.3760852
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 66,
+      "name": "Tree_13_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 65,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.95581478,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            1.9116296,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 67,
+      "name": "Tree_13_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 65,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.3212645,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 68,
+      "name": "Tree_13_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 65,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.8674443,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 69,
+      "name": "gen_Tree_14",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.4988056,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.4988056,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            70,
+            71,
+            72
+          ]
+        },
+        "Transform": {
+          "position": [
+            7.4550004,
+            0,
+            0.5087139
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 70,
+      "name": "Tree_14_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 69,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            1.0491639,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            2.0983279,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 71,
+      "name": "Tree_14_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 69,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.5479696,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 72,
+      "name": "Tree_14_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 69,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            3.1474917,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 73,
+      "name": "gen_Tree_15",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            1.3936118,
+            0
+          ],
+          "halfExtents": [
+            0.34999999,
+            1.3936118,
+            0.34999999
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            74,
+            75,
+            76
+          ]
+        },
+        "Transform": {
+          "position": [
+            -7.8124175,
+            0,
+            3.6044159
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 74,
+      "name": "Tree_15_Trunk",
+      "components": {
+        "Hierarchy": {
+          "parent": 73,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cylinder",
+          "material": "wood",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.97552824,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            1.9510565,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": 75,
+      "name": "Tree_15_Leaves",
+      "components": {
+        "Hierarchy": {
+          "parent": 73,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.3691401,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            2.4000001,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "id": 76,
+      "name": "Tree_15_Leaves2",
+      "components": {
+        "Hierarchy": {
+          "parent": 73,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cone",
+          "material": "green",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            2.9265847,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.8,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 77,
+      "name": "gen_Rock_0",
+      "components": {
+        "Collider": {
+          "shape": 1,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "sphere",
+          "material": "stone",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            8.5394077,
+            0.50891674,
+            -9.825386
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.8902622,
+            1.1632384,
+            1.5994527
+          ]
+        }
+      }
+    },
+    {
+      "id": 78,
+      "name": "gen_Rock_1",
+      "components": {
+        "Collider": {
+          "shape": 1,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "sphere",
+          "material": "stone",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -17.999826,
+            0.34632903,
+            -7.9093623
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.2863649,
+            0.79160923,
+            1.0884627
+          ]
+        }
+      }
+    },
+    {
+      "id": 80,
+      "name": "gen_Rock_3",
+      "components": {
+        "Collider": {
+          "shape": 1,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "sphere",
+          "material": "stone",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            19.347607,
+            0.30059713,
+            11.073275
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.1165036,
+            0.68707919,
+            0.94473392
+          ]
+        }
+      }
+    },
+    {
+      "id": 81,
+      "name": "gen_Rock_4",
+      "components": {
+        "Collider": {
+          "shape": 1,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "sphere",
+          "material": "stone",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            3.1874018,
+            0.40337238,
+            -8.1274357
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.4982402,
+            0.92199403,
+            1.2677418
+          ]
+        }
+      }
+    },
+    {
+      "id": 83,
+      "name": "gen_Rock_6",
+      "components": {
+        "Collider": {
+          "shape": 1,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "sphere",
+          "material": "stone",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -14.768284,
+            0.27050644,
+            13.611506
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.0047382,
+            0.61830044,
+            0.8501631
+          ]
+        }
+      }
+    },
+    {
+      "id": 84,
+      "name": "gen_Rock_7",
+      "components": {
+        "Collider": {
+          "shape": 1,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "sphere",
+          "material": "stone",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -13.998609,
+            0.45764086,
+            -3.797703
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.6998088,
+            1.0460362,
+            1.4382999
+          ]
+        }
+      }
+    },
+    {
+      "id": 85,
+      "name": "gen_Crate_0",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "crate",
+          "visible": true,
+          "castShadow": true
+        },
+        "RigidBody": {
+          "bodyType": 1,
+          "mass": 2,
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "angularVelocity": [
+            0,
+            0,
+            0
+          ],
+          "restitution": 0.050000001,
+          "friction": 0.80000001,
+          "linearDamping": 0.050000001,
+          "useGravity": true,
+          "freezeRotation": true
+        },
+        "Transform": {
+          "position": [
+            -3.5,
+            0.5,
+            3
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 86,
+      "name": "gen_Crate_1",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "crate",
+          "visible": true,
+          "castShadow": true
+        },
+        "RigidBody": {
+          "bodyType": 1,
+          "mass": 2,
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "angularVelocity": [
+            0,
+            0,
+            0
+          ],
+          "restitution": 0.050000001,
+          "friction": 0.80000001,
+          "linearDamping": 0.050000001,
+          "useGravity": true,
+          "freezeRotation": true
+        },
+        "Transform": {
+          "position": [
+            -2.4000001,
+            0.5,
+            4.0999999
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 87,
+      "name": "gen_Crate_2",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "crate",
+          "visible": true,
+          "castShadow": true
+        },
+        "RigidBody": {
+          "bodyType": 1,
+          "mass": 2,
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "angularVelocity": [
+            0,
+            0,
+            0
+          ],
+          "restitution": 0.050000001,
+          "friction": 0.80000001,
+          "linearDamping": 0.050000001,
+          "useGravity": true,
+          "freezeRotation": true
+        },
+        "Transform": {
+          "position": [
+            -1.3,
+            1.55,
+            3
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 88,
+      "name": "gen_Crate_3",
+      "components": {
+        "Collider": {
+          "shape": 0,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.5,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "crate",
+          "visible": true,
+          "castShadow": true
+        },
+        "RigidBody": {
+          "bodyType": 1,
+          "mass": 2,
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "angularVelocity": [
+            0,
+            0,
+            0
+          ],
+          "restitution": 0.050000001,
+          "friction": 0.80000001,
+          "linearDamping": 0.050000001,
+          "useGravity": true,
+          "freezeRotation": true
+        },
+        "Transform": {
+          "position": [
+            -0.19999993,
+            1.55,
+            4.0999999
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 89,
+      "name": "gen_Gem_0",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "gold",
+          "visible": true,
+          "castShadow": true
+        },
+        "Pickup": {
+          "itemId": "gem",
+          "count": 1,
+          "collected": false,
+          "bobPhase": 0
+        },
+        "Transform": {
+          "position": [
+            -11.371602,
+            1,
+            -3.7120132
+          ],
+          "rotation": [
+            0,
+            2.0097327,
+            0
+          ],
+          "scale": [
+            0.34999999,
+            0.34999999,
+            0.34999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 90,
+      "name": "gen_Gem_1",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "gold",
+          "visible": true,
+          "castShadow": true
+        },
+        "Pickup": {
+          "itemId": "gem",
+          "count": 1,
+          "collected": false,
+          "bobPhase": 0
+        },
+        "Transform": {
+          "position": [
+            -6.1555715,
+            1,
+            -0.30952188
+          ],
+          "rotation": [
+            0,
+            1.1867913,
+            0
+          ],
+          "scale": [
+            0.34999999,
+            0.34999999,
+            0.34999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 91,
+      "name": "gen_Gem_2",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "gold",
+          "visible": true,
+          "castShadow": true
+        },
+        "Pickup": {
+          "itemId": "gem",
+          "count": 1,
+          "collected": false,
+          "bobPhase": 0
+        },
+        "Transform": {
+          "position": [
+            4.1973443,
+            1,
+            -9.9538183
+          ],
+          "rotation": [
+            0,
+            0.21398115,
+            0
+          ],
+          "scale": [
+            0.34999999,
+            0.34999999,
+            0.34999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 92,
+      "name": "gen_Gem_3",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "gold",
+          "visible": true,
+          "castShadow": true
+        },
+        "Pickup": {
+          "itemId": "gem",
+          "count": 1,
+          "collected": false,
+          "bobPhase": 0
+        },
+        "Transform": {
+          "position": [
+            -2.3855484,
+            1,
+            5.4684787
+          ],
+          "rotation": [
+            0,
+            1.4564543,
+            0
+          ],
+          "scale": [
+            0.34999999,
+            0.34999999,
+            0.34999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 93,
+      "name": "gen_Gem_4",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "gold",
+          "visible": true,
+          "castShadow": true
+        },
+        "Pickup": {
+          "itemId": "gem",
+          "count": 1,
+          "collected": false,
+          "bobPhase": 0
+        },
+        "Transform": {
+          "position": [
+            -16.275661,
+            1,
+            -5.864645
+          ],
+          "rotation": [
+            0,
+            0.20387003,
+            0
+          ],
+          "scale": [
+            0.34999999,
+            0.34999999,
+            0.34999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 94,
+      "name": "gen_Gem_5",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "gold",
+          "visible": true,
+          "castShadow": true
+        },
+        "Pickup": {
+          "itemId": "gem",
+          "count": 1,
+          "collected": false,
+          "bobPhase": 0
+        },
+        "Transform": {
+          "position": [
+            16.599863,
+            1,
+            -13.922826
+          ],
+          "rotation": [
+            0,
+            0.79985416,
+            0
+          ],
+          "scale": [
+            0.34999999,
+            0.34999999,
+            0.34999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 95,
+      "name": "gen_Gem_6",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "gold",
+          "visible": true,
+          "castShadow": true
+        },
+        "Pickup": {
+          "itemId": "gem",
+          "count": 1,
+          "collected": false,
+          "bobPhase": 0
+        },
+        "Transform": {
+          "position": [
+            6.7576356,
+            1,
+            14.711452
+          ],
+          "rotation": [
+            0,
+            1.4520339,
+            0
+          ],
+          "scale": [
+            0.34999999,
+            0.34999999,
+            0.34999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 96,
+      "name": "gen_Gem_7",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "gold",
+          "visible": true,
+          "castShadow": true
+        },
+        "Pickup": {
+          "itemId": "gem",
+          "count": 1,
+          "collected": false,
+          "bobPhase": 0
+        },
+        "Transform": {
+          "position": [
+            9.0437727,
+            1,
+            -2.8211229
+          ],
+          "rotation": [
+            0,
+            2.9823544,
+            0
+          ],
+          "scale": [
+            0.34999999,
+            0.34999999,
+            0.34999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 97,
+      "name": "gen_Gem_8",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "gold",
+          "visible": true,
+          "castShadow": true
+        },
+        "Pickup": {
+          "itemId": "gem",
+          "count": 1,
+          "collected": false,
+          "bobPhase": 0
+        },
+        "Transform": {
+          "position": [
+            -2.3747263,
+            1,
+            15.650384
+          ],
+          "rotation": [
+            0,
+            0.58099896,
+            0
+          ],
+          "scale": [
+            0.34999999,
+            0.34999999,
+            0.34999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 98,
+      "name": "gen_Gem_9",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "gold",
+          "visible": true,
+          "castShadow": true
+        },
+        "Pickup": {
+          "itemId": "gem",
+          "count": 1,
+          "collected": false,
+          "bobPhase": 0
+        },
+        "Transform": {
+          "position": [
+            -15.471738,
+            1,
+            -16.279922
+          ],
+          "rotation": [
+            0,
+            0.062538184,
+            0
+          ],
+          "scale": [
+            0.34999999,
+            0.34999999,
+            0.34999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 99,
+      "name": "gen_PlayerSpawn",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            14.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 100,
+      "name": "gen_EnemySpawn_0",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            14.589606,
+            0,
+            6.1683865
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 101,
+      "name": "gen_EnemySpawn_1",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            -6.1683869,
+            0,
+            14.589606
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 102,
+      "name": "gen_EnemySpawn_2",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            -14.589605,
+            0,
+            -6.1683893
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 103,
+      "name": "gen_EnemySpawn_3",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            6.1683884,
+            0,
+            -14.589606
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 104,
+      "name": "Sun",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Light": {
+          "type": 0,
+          "color": [
+            1,
+            0.94,
+            0.81999999
+          ],
+          "intensity": 1.55,
+          "range": 60,
+          "spotAngle": 35,
+          "castShadow": true
+        },
+        "Script": {
+          "path": "scripts/daynight.lua",
+          "enabled": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            18,
+            0
+          ],
+          "rotation": [
+            -0.95993108,
+            3.1415927,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 105,
+      "name": "Moon",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Light": {
+          "type": 0,
+          "color": [
+            0.44999999,
+            0.60000002,
+            1
+          ],
+          "intensity": 0.12,
+          "range": 60,
+          "spotAngle": 35,
+          "castShadow": false
+        },
+        "Transform": {
+          "position": [
+            0,
+            18,
+            0
+          ],
+          "rotation": [
+            -0.66322511,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 106,
+      "name": "MainCamera",
+      "components": {
+        "AudioListener": {
+          "enabled": true
+        },
+        "Camera": {
+          "primary": true,
+          "orthographic": false,
+          "fov": 58,
+          "orthoSize": 6,
+          "nearPlane": 0.1,
+          "farPlane": 300,
+          "priority": 0
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            0,
+            7,
+            25
+          ],
+          "rotation": [
+            -0.41887903,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 107,
+      "name": "Player",
+      "components": {
+        "Animator": {
+          "clip": "player_idle",
+          "controller": "",
+          "speed": 1,
+          "playing": true,
+          "state": "idle",
+          "time": 0,
+          "stateTime": 0
+        },
+        "AudioSource": {
+          "clip": "step",
+          "volume": 0.25,
+          "loop": false,
+          "playOnAwake": false,
+          "spatial": false,
+          "minDistance": 1,
+          "maxDistance": 20,
+          "pitch": 1
+        },
+        "CharacterController": {
+          "radius": 0.40000001,
+          "height": 1.8,
+          "moveSpeed": 5.5999999,
+          "jumpSpeed": 8,
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "grounded": false,
+          "skin": 0.029999999
+        },
+        "Collider": {
+          "shape": 2,
+          "center": [
+            0,
+            0.89999998,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.40000001,
+          "height": 1.8,
+          "trigger": false
+        },
+        "Health": {
+          "current": 100,
+          "max": 100,
+          "invincible": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            108
+          ]
+        },
+        "Inventory": {
+          "capacity": 12,
+          "gold": 0,
+          "items": []
+        },
+        "Script": {
+          "path": "scripts/player.lua",
+          "enabled": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            14.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 108,
+      "name": "PlayerBody",
+      "components": {
+        "Hierarchy": {
+          "parent": 107,
+          "children": [
+            109,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.98000002,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 109,
+      "name": "PlayerTorso",
+      "components": {
+        "Hierarchy": {
+          "parent": 108,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "player",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.72000003,
+            0.81999999,
+            0.41999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 110,
+      "name": "PlayerHead",
+      "components": {
+        "Hierarchy": {
+          "parent": 108,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "skin",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.68000001,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.44,
+            0.44,
+            0.44
+          ]
+        }
+      }
+    },
+    {
+      "id": 111,
+      "name": "PlayerArmL",
+      "components": {
+        "Hierarchy": {
+          "parent": 108,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "skin",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0.51999998,
+            0.079999998,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0.079999998
+          ],
+          "scale": [
+            0.22,
+            0.68000001,
+            0.22
+          ]
+        }
+      }
+    },
+    {
+      "id": 112,
+      "name": "PlayerArmR",
+      "components": {
+        "Hierarchy": {
+          "parent": 108,
+          "children": [
+            115
+          ]
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "skin",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -0.51999998,
+            0.079999998,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            -0.079999998
+          ],
+          "scale": [
+            0.22,
+            0.68000001,
+            0.22
+          ]
+        }
+      }
+    },
+    {
+      "id": 113,
+      "name": "PlayerLegL",
+      "components": {
+        "Hierarchy": {
+          "parent": 108,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "dark",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0.2,
+            -0.72000003,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.25999999,
+            0.62,
+            0.25999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 114,
+      "name": "PlayerLegR",
+      "components": {
+        "Hierarchy": {
+          "parent": 108,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "dark",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -0.2,
+            -0.72000003,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.25999999,
+            0.62,
+            0.25999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 115,
+      "name": "PlayerSword",
+      "components": {
+        "Hierarchy": {
+          "parent": 112,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "gold",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            -0.55000001,
+            0.12
+          ],
+          "rotation": [
+            0.5,
+            0,
+            0
+          ],
+          "scale": [
+            0.090000004,
+            0.85000002,
+            0.090000004
+          ]
+        }
+      }
+    },
+    {
+      "id": 116,
+      "name": "Enemy1",
+      "components": {
+        "Animator": {
+          "clip": "enemy_walk",
+          "controller": "",
+          "speed": 1,
+          "playing": true,
+          "state": "idle",
+          "time": 0,
+          "stateTime": 0
+        },
+        "CharacterController": {
+          "radius": 0.44999999,
+          "height": 1.9,
+          "moveSpeed": 3.3,
+          "jumpSpeed": 6.5,
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "grounded": false,
+          "skin": 0.029999999
+        },
+        "Collider": {
+          "shape": 2,
+          "center": [
+            0,
+            0.94999999,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.44999999,
+          "height": 1.9,
+          "trigger": false
+        },
+        "Health": {
+          "current": 80,
+          "max": 80,
+          "invincible": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            117
+          ]
+        },
+        "NavigationAgent": {
+          "radius": 0.44999999,
+          "speed": 3.3,
+          "repathInterval": 0.34999999,
+          "target": [
+            14.589606,
+            0,
+            6.1683865
+          ],
+          "hasTarget": false,
+          "repathTimer": 0,
+          "path": [],
+          "pathIndex": 0
+        },
+        "Script": {
+          "path": "scripts/enemy.lua",
+          "enabled": true
+        },
+        "Transform": {
+          "position": [
+            14.589606,
+            0,
+            6.1683865
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 117,
+      "name": "Enemy1Body",
+      "components": {
+        "Hierarchy": {
+          "parent": 116,
+          "children": [
+            118,
+            119,
+            120,
+            121,
+            122,
+            123
+          ]
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.98000002,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 118,
+      "name": "Enemy1Torso",
+      "components": {
+        "Hierarchy": {
+          "parent": 117,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "enemy",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.72000003,
+            0.81999999,
+            0.41999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 119,
+      "name": "Enemy1Head",
+      "components": {
+        "Hierarchy": {
+          "parent": 117,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "skin",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.68000001,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.44,
+            0.44,
+            0.44
+          ]
+        }
+      }
+    },
+    {
+      "id": 120,
+      "name": "Enemy1ArmL",
+      "components": {
+        "Hierarchy": {
+          "parent": 117,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "enemy",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0.51999998,
+            0.079999998,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0.079999998
+          ],
+          "scale": [
+            0.22,
+            0.68000001,
+            0.22
+          ]
+        }
+      }
+    },
+    {
+      "id": 121,
+      "name": "Enemy1ArmR",
+      "components": {
+        "Hierarchy": {
+          "parent": 117,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "enemy",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -0.51999998,
+            0.079999998,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            -0.079999998
+          ],
+          "scale": [
+            0.22,
+            0.68000001,
+            0.22
+          ]
+        }
+      }
+    },
+    {
+      "id": 122,
+      "name": "Enemy1LegL",
+      "components": {
+        "Hierarchy": {
+          "parent": 117,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "dark",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0.2,
+            -0.72000003,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.25999999,
+            0.62,
+            0.25999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 123,
+      "name": "Enemy1LegR",
+      "components": {
+        "Hierarchy": {
+          "parent": 117,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "dark",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -0.2,
+            -0.72000003,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.25999999,
+            0.62,
+            0.25999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 124,
+      "name": "Enemy2",
+      "components": {
+        "Animator": {
+          "clip": "",
+          "controller": "",
+          "speed": 1,
+          "playing": true,
+          "state": "idle",
+          "time": 0,
+          "stateTime": 0
+        },
+        "CharacterController": {
+          "radius": 0.44999999,
+          "height": 1.9,
+          "moveSpeed": 3.3,
+          "jumpSpeed": 6.5,
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "grounded": false,
+          "skin": 0.029999999
+        },
+        "Collider": {
+          "shape": 2,
+          "center": [
+            0,
+            0.94999999,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.44999999,
+          "height": 1.9,
+          "trigger": false
+        },
+        "Health": {
+          "current": 60,
+          "max": 60,
+          "invincible": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            125
+          ]
+        },
+        "NavigationAgent": {
+          "radius": 0.44999999,
+          "speed": 3.3,
+          "repathInterval": 0.34999999,
+          "target": [
+            -6.1683869,
+            0,
+            14.589606
+          ],
+          "hasTarget": false,
+          "repathTimer": 0,
+          "path": [],
+          "pathIndex": 0
+        },
+        "Script": {
+          "path": "scripts/enemy.lua",
+          "enabled": true
+        },
+        "Transform": {
+          "position": [
+            -6.1683869,
+            0,
+            14.589606
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 125,
+      "name": "Enemy2Body",
+      "components": {
+        "Hierarchy": {
+          "parent": 124,
+          "children": [
+            126,
+            127,
+            128,
+            129,
+            130,
+            131
+          ]
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.98000002,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 126,
+      "name": "Enemy2Torso",
+      "components": {
+        "Hierarchy": {
+          "parent": 125,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "enemy",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.72000003,
+            0.81999999,
+            0.41999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 127,
+      "name": "Enemy2Head",
+      "components": {
+        "Hierarchy": {
+          "parent": 125,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "skin",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.68000001,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.44,
+            0.44,
+            0.44
+          ]
+        }
+      }
+    },
+    {
+      "id": 128,
+      "name": "Enemy2ArmL",
+      "components": {
+        "Hierarchy": {
+          "parent": 125,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "enemy",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0.51999998,
+            0.079999998,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0.079999998
+          ],
+          "scale": [
+            0.22,
+            0.68000001,
+            0.22
+          ]
+        }
+      }
+    },
+    {
+      "id": 129,
+      "name": "Enemy2ArmR",
+      "components": {
+        "Hierarchy": {
+          "parent": 125,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "enemy",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -0.51999998,
+            0.079999998,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            -0.079999998
+          ],
+          "scale": [
+            0.22,
+            0.68000001,
+            0.22
+          ]
+        }
+      }
+    },
+    {
+      "id": 130,
+      "name": "Enemy2LegL",
+      "components": {
+        "Hierarchy": {
+          "parent": 125,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "dark",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0.2,
+            -0.72000003,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.25999999,
+            0.62,
+            0.25999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 131,
+      "name": "Enemy2LegR",
+      "components": {
+        "Hierarchy": {
+          "parent": 125,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "dark",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -0.2,
+            -0.72000003,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.25999999,
+            0.62,
+            0.25999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 132,
+      "name": "Enemy3",
+      "components": {
+        "Animator": {
+          "clip": "",
+          "controller": "",
+          "speed": 1,
+          "playing": true,
+          "state": "idle",
+          "time": 0,
+          "stateTime": 0
+        },
+        "CharacterController": {
+          "radius": 0.44999999,
+          "height": 1.9,
+          "moveSpeed": 3.3,
+          "jumpSpeed": 6.5,
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "grounded": false,
+          "skin": 0.029999999
+        },
+        "Collider": {
+          "shape": 2,
+          "center": [
+            0,
+            0.94999999,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.44999999,
+          "height": 1.9,
+          "trigger": false
+        },
+        "Health": {
+          "current": 60,
+          "max": 60,
+          "invincible": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            133
+          ]
+        },
+        "NavigationAgent": {
+          "radius": 0.44999999,
+          "speed": 3.3,
+          "repathInterval": 0.34999999,
+          "target": [
+            -14.589605,
+            0,
+            -6.1683893
+          ],
+          "hasTarget": false,
+          "repathTimer": 0,
+          "path": [],
+          "pathIndex": 0
+        },
+        "Script": {
+          "path": "scripts/enemy.lua",
+          "enabled": true
+        },
+        "Transform": {
+          "position": [
+            -14.589605,
+            0,
+            -6.1683893
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 133,
+      "name": "Enemy3Body",
+      "components": {
+        "Hierarchy": {
+          "parent": 132,
+          "children": [
+            134,
+            135,
+            136,
+            137,
+            138,
+            139
+          ]
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.98000002,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 134,
+      "name": "Enemy3Torso",
+      "components": {
+        "Hierarchy": {
+          "parent": 133,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "enemy",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.72000003,
+            0.81999999,
+            0.41999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 135,
+      "name": "Enemy3Head",
+      "components": {
+        "Hierarchy": {
+          "parent": 133,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "skin",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.68000001,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.44,
+            0.44,
+            0.44
+          ]
+        }
+      }
+    },
+    {
+      "id": 136,
+      "name": "Enemy3ArmL",
+      "components": {
+        "Hierarchy": {
+          "parent": 133,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "enemy",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0.51999998,
+            0.079999998,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0.079999998
+          ],
+          "scale": [
+            0.22,
+            0.68000001,
+            0.22
+          ]
+        }
+      }
+    },
+    {
+      "id": 137,
+      "name": "Enemy3ArmR",
+      "components": {
+        "Hierarchy": {
+          "parent": 133,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "enemy",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -0.51999998,
+            0.079999998,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            -0.079999998
+          ],
+          "scale": [
+            0.22,
+            0.68000001,
+            0.22
+          ]
+        }
+      }
+    },
+    {
+      "id": 138,
+      "name": "Enemy3LegL",
+      "components": {
+        "Hierarchy": {
+          "parent": 133,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "dark",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0.2,
+            -0.72000003,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.25999999,
+            0.62,
+            0.25999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 139,
+      "name": "Enemy3LegR",
+      "components": {
+        "Hierarchy": {
+          "parent": 133,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "dark",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -0.2,
+            -0.72000003,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.25999999,
+            0.62,
+            0.25999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 140,
+      "name": "Enemy4",
+      "components": {
+        "Animator": {
+          "clip": "",
+          "controller": "",
+          "speed": 1,
+          "playing": true,
+          "state": "idle",
+          "time": 0,
+          "stateTime": 0
+        },
+        "CharacterController": {
+          "radius": 0.44999999,
+          "height": 1.9,
+          "moveSpeed": 3.3,
+          "jumpSpeed": 6.5,
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "grounded": false,
+          "skin": 0.029999999
+        },
+        "Collider": {
+          "shape": 2,
+          "center": [
+            0,
+            0.94999999,
+            0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "radius": 0.44999999,
+          "height": 1.9,
+          "trigger": false
+        },
+        "Health": {
+          "current": 60,
+          "max": 60,
+          "invincible": false
+        },
+        "Hierarchy": {
+          "parent": 0,
+          "children": [
+            141
+          ]
+        },
+        "NavigationAgent": {
+          "radius": 0.44999999,
+          "speed": 3.3,
+          "repathInterval": 0.34999999,
+          "target": [
+            6.1683884,
+            0,
+            -14.589606
+          ],
+          "hasTarget": false,
+          "repathTimer": 0,
+          "path": [],
+          "pathIndex": 0
+        },
+        "Script": {
+          "path": "scripts/enemy.lua",
+          "enabled": true
+        },
+        "Transform": {
+          "position": [
+            6.1683884,
+            0,
+            -14.589606
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 141,
+      "name": "Enemy4Body",
+      "components": {
+        "Hierarchy": {
+          "parent": 140,
+          "children": [
+            142,
+            143,
+            144,
+            145,
+            146,
+            147
+          ]
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.98000002,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": 142,
+      "name": "Enemy4Torso",
+      "components": {
+        "Hierarchy": {
+          "parent": 141,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "enemy",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.72000003,
+            0.81999999,
+            0.41999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 143,
+      "name": "Enemy4Head",
+      "components": {
+        "Hierarchy": {
+          "parent": 141,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "skin",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0,
+            0.68000001,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.44,
+            0.44,
+            0.44
+          ]
+        }
+      }
+    },
+    {
+      "id": 144,
+      "name": "Enemy4ArmL",
+      "components": {
+        "Hierarchy": {
+          "parent": 141,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "enemy",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0.51999998,
+            0.079999998,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0.079999998
+          ],
+          "scale": [
+            0.22,
+            0.68000001,
+            0.22
+          ]
+        }
+      }
+    },
+    {
+      "id": 145,
+      "name": "Enemy4ArmR",
+      "components": {
+        "Hierarchy": {
+          "parent": 141,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "enemy",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -0.51999998,
+            0.079999998,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            -0.079999998
+          ],
+          "scale": [
+            0.22,
+            0.68000001,
+            0.22
+          ]
+        }
+      }
+    },
+    {
+      "id": 146,
+      "name": "Enemy4LegL",
+      "components": {
+        "Hierarchy": {
+          "parent": 141,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "dark",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            0.2,
+            -0.72000003,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.25999999,
+            0.62,
+            0.25999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 147,
+      "name": "Enemy4LegR",
+      "components": {
+        "Hierarchy": {
+          "parent": 141,
+          "children": []
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "dark",
+          "visible": true,
+          "castShadow": true
+        },
+        "Transform": {
+          "position": [
+            -0.2,
+            -0.72000003,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.25999999,
+            0.62,
+            0.25999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 148,
+      "name": "GoalBeacon",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Light": {
+          "type": 1,
+          "color": [
+            1,
+            0.85000002,
+            0.30000001
+          ],
+          "intensity": 2.4000001,
+          "range": 12,
+          "spotAngle": 35,
+          "castShadow": false
+        },
+        "MeshRenderer": {
+          "mesh": "cube",
+          "material": "gold",
+          "visible": true,
+          "castShadow": true
+        },
+        "ParticleEmitter": {
+          "emitting": true,
+          "maxParticles": 60,
+          "rate": 18,
+          "lifetime": 1.1,
+          "velocity": [
+            0,
+            1.6,
+            0
+          ],
+          "velocityRandom": [
+            0.40000001,
+            0.30000001,
+            0.40000001
+          ],
+          "colorStart": [
+            1,
+            0.85000002,
+            0.30000001,
+            0.89999998
+          ],
+          "colorEnd": [
+            1,
+            0.5,
+            0.050000001,
+            0
+          ],
+          "sizeStart": 0.16,
+          "sizeEnd": 0.029999999
+        },
+        "Transform": {
+          "position": [
+            -14,
+            1.15,
+            -14
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.44999999,
+            1.6,
+            0.44999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 149,
+      "name": "HUDPanel",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "UIElement": {
+          "kind": 0,
+          "text": "",
+          "anchor": [
+            0,
+            0
+          ],
+          "position": [
+            14,
+            14
+          ],
+          "size": [
+            420,
+            118
+          ],
+          "color": [
+            0.050000001,
+            0.059999999,
+            0.1,
+            0.77999997
+          ],
+          "textColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fontSize": 18,
+          "onClick": "",
+          "interactable": false,
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": 150,
+      "name": "HealthText",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "UIElement": {
+          "kind": 1,
+          "text": "Health 100/100",
+          "anchor": [
+            0,
+            0
+          ],
+          "position": [
+            30,
+            26
+          ],
+          "size": [
+            390,
+            26
+          ],
+          "color": [
+            0.050000001,
+            0.059999999,
+            0.1,
+            0.77999997
+          ],
+          "textColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fontSize": 18,
+          "onClick": "",
+          "interactable": false,
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": 151,
+      "name": "ObjectiveText",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "UIElement": {
+          "kind": 1,
+          "text": "Collect gems, then reach the beacon",
+          "anchor": [
+            0,
+            0
+          ],
+          "position": [
+            30,
+            56
+          ],
+          "size": [
+            390,
+            26
+          ],
+          "color": [
+            0.050000001,
+            0.059999999,
+            0.1,
+            0.77999997
+          ],
+          "textColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fontSize": 18,
+          "onClick": "",
+          "interactable": false,
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": 152,
+      "name": "StatsText",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "UIElement": {
+          "kind": 1,
+          "text": "Gems 0/8",
+          "anchor": [
+            0,
+            0
+          ],
+          "position": [
+            30,
+            86
+          ],
+          "size": [
+            390,
+            26
+          ],
+          "color": [
+            0.050000001,
+            0.059999999,
+            0.1,
+            0.77999997
+          ],
+          "textColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fontSize": 18,
+          "onClick": "",
+          "interactable": false,
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": 153,
+      "name": "MessageText",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "UIElement": {
+          "kind": 1,
+          "text": "",
+          "anchor": [
+            0.5,
+            1
+          ],
+          "position": [
+            0,
+            -118
+          ],
+          "size": [
+            760,
+            34
+          ],
+          "color": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "textColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fontSize": 18,
+          "onClick": "",
+          "interactable": false,
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": 154,
+      "name": "ControlsText",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "UIElement": {
+          "kind": 1,
+          "text": "WASD move  Space jump  J attack  E rest",
+          "anchor": [
+            0,
+            1
+          ],
+          "position": [
+            16,
+            -42
+          ],
+          "size": [
+            640,
+            28
+          ],
+          "color": [
+            0,
+            0,
+            0,
+            0.34999999
+          ],
+          "textColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fontSize": 18,
+          "onClick": "",
+          "interactable": false,
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": 155,
+      "name": "RestartButton",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "UIElement": {
+          "kind": 2,
+          "text": "Restart",
+          "anchor": [
+            1,
+            1
+          ],
+          "position": [
+            -16,
+            -16
+          ],
+          "size": [
+            150,
+            46
+          ],
+          "color": [
+            0.1,
+            0.25,
+            0.44999999,
+            0.89999998
+          ],
+          "textColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fontSize": 18,
+          "onClick": "OnRestartClicked",
+          "interactable": true,
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": 156,
+      "name": "EndPanel",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "UIElement": {
+          "kind": 0,
+          "text": "",
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "position": [
+            0,
+            0
+          ],
+          "size": [
+            520,
+            170
+          ],
+          "color": [
+            0.029999999,
+            0.039999999,
+            0.079999998,
+            0.88
+          ],
+          "textColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fontSize": 18,
+          "onClick": "",
+          "interactable": false,
+          "visible": false
+        }
+      }
+    },
+    {
+      "id": 157,
+      "name": "EndText",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "UIElement": {
+          "kind": 1,
+          "text": "",
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "position": [
+            0,
+            -55
+          ],
+          "size": [
+            480,
+            40
+          ],
+          "color": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "textColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fontSize": 18,
+          "onClick": "",
+          "interactable": false,
+          "visible": false
+        }
+      }
+    },
+    {
+      "id": 158,
+      "name": "EndButton",
+      "components": {
+        "Hierarchy": {
+          "parent": 0,
+          "children": []
+        },
+        "Transform": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "UIElement": {
+          "kind": 2,
+          "text": "Play Again",
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "position": [
+            0,
+            30
+          ],
+          "size": [
+            190,
+            48
+          ],
+          "color": [
+            0.12,
+            0.34999999,
+            0.2,
+            0.94999999
+          ],
+          "textColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fontSize": 18,
+          "onClick": "OnRestartClicked",
+          "interactable": true,
+          "visible": false
+        }
+      }
+    }
+  ]
+}

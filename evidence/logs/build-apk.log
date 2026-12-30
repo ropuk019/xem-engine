@@ -1,0 +1,6 @@
+== project: XEMSurvival  apk: demos/xem-survival/dist/XEMSurvival-android-arm64.apk
+== compiling libxem.so
+/data/user/0/ai.antigem/files/home/projects/xem-engine/android/jni/xem_jni.cpp:68:40: error: use of undeclared identifier 'NavigationAgent'
+   68 |         auto& nav = scene.registry.add<NavigationAgent>(enemy);
+      |                                        ^~~~~~~~~~~~~~~
+1 error generated.

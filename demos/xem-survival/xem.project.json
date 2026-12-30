@@ -1,0 +1,265 @@
+{
+  "schema": "xem.project/1",
+  "name": "XEMSurvival",
+  "version": "0.1.0",
+  "engine": "0.1.0",
+  "description": "XEM Engine project: XEMSurvival",
+  "startScene": "Main",
+  "scenes": [
+    {
+      "name": "Main",
+      "path": "scenes/main.json"
+    }
+  ],
+  "scripts": [
+    {
+      "path": "scripts/daynight.lua"
+    },
+    {
+      "path": "scripts/enemy.lua"
+    },
+    {
+      "path": "scripts/player.lua"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/attack.wav",
+      "type": "audio",
+      "size": 21212,
+      "hash": "16404369630414667168"
+    },
+    {
+      "path": "assets/die.wav",
+      "type": "audio",
+      "size": 97064,
+      "hash": "18189825506902195687"
+    },
+    {
+      "path": "assets/hit.wav",
+      "type": "audio",
+      "size": 28268,
+      "hash": "11879956361444589056"
+    },
+    {
+      "path": "assets/hurt.wav",
+      "type": "audio",
+      "size": 49436,
+      "hash": "1591228478077183555"
+    },
+    {
+      "path": "assets/jump.wav",
+      "type": "audio",
+      "size": 31796,
+      "hash": "17761620111379767084"
+    },
+    {
+      "path": "assets/lose.wav",
+      "type": "audio",
+      "size": 141164,
+      "hash": "6318209814705238636"
+    },
+    {
+      "path": "assets/materials/crate.json",
+      "type": "data",
+      "size": 66,
+      "hash": "4936006915948292672"
+    },
+    {
+      "path": "assets/materials/dark.json",
+      "type": "data",
+      "size": 59,
+      "hash": "14048954769796751093"
+    },
+    {
+      "path": "assets/materials/enemy.json",
+      "type": "data",
+      "size": 86,
+      "hash": "15936447379834827716"
+    },
+    {
+      "path": "assets/materials/gold.json",
+      "type": "data",
+      "size": 84,
+      "hash": "5979800841732030603"
+    },
+    {
+      "path": "assets/materials/ground.json",
+      "type": "data",
+      "size": 73,
+      "hash": "10720136794047907140"
+    },
+    {
+      "path": "assets/materials/leaf.json",
+      "type": "data",
+      "size": 55,
+      "hash": "2326642170842190960"
+    },
+    {
+      "path": "assets/materials/player.json",
+      "type": "data",
+      "size": 60,
+      "hash": "12431101108010178408"
+    },
+    {
+      "path": "assets/materials/skin.json",
+      "type": "data",
+      "size": 59,
+      "hash": "17262185640305837695"
+    },
+    {
+      "path": "assets/materials/stone.json",
+      "type": "data",
+      "size": 60,
+      "hash": "12303075929892545313"
+    },
+    {
+      "path": "assets/materials/wood.json",
+      "type": "data",
+      "size": 58,
+      "hash": "10939962060934226583"
+    },
+    {
+      "path": "assets/pickup.wav",
+      "type": "audio",
+      "size": 35324,
+      "hash": "13402211830389082056"
+    },
+    {
+      "path": "assets/step.wav",
+      "type": "audio",
+      "size": 10628,
+      "hash": "1607401834237421156"
+    },
+    {
+      "path": "assets/win.wav",
+      "type": "audio",
+      "size": 123524,
+      "hash": "9878207889163930184"
+    }
+  ],
+  "systems": [
+    {
+      "name": "TransformSystem",
+      "dependencies": []
+    },
+    {
+      "name": "AnimationSystem",
+      "dependencies": [
+        "TransformSystem"
+      ]
+    },
+    {
+      "name": "ScriptSystem",
+      "dependencies": [
+        "TransformSystem"
+      ]
+    },
+    {
+      "name": "PhysicsSystem",
+      "dependencies": [
+        "TransformSystem"
+      ]
+    },
+    {
+      "name": "CharacterSystem",
+      "dependencies": [
+        "PhysicsSystem",
+        "TransformSystem"
+      ]
+    },
+    {
+      "name": "NavigationSystem",
+      "dependencies": [
+        "TransformSystem"
+      ]
+    },
+    {
+      "name": "ParticleSystem",
+      "dependencies": [
+        "TransformSystem"
+      ]
+    },
+    {
+      "name": "UISystem",
+      "dependencies": []
+    },
+    {
+      "name": "AudioSystem",
+      "dependencies": [
+        "TransformSystem"
+      ]
+    }
+  ],
+  "input": {
+    "actions": [
+      {
+        "name": "MoveForward",
+        "keys": [
+          "W",
+          "Up"
+        ]
+      },
+      {
+        "name": "MoveBackward",
+        "keys": [
+          "S",
+          "Down"
+        ]
+      },
+      {
+        "name": "MoveLeft",
+        "keys": [
+          "A",
+          "Left"
+        ]
+      },
+      {
+        "name": "MoveRight",
+        "keys": [
+          "D",
+          "Right"
+        ]
+      },
+      {
+        "name": "Jump",
+        "keys": [
+          "Space"
+        ]
+      },
+      {
+        "name": "Attack",
+        "keys": [
+          "J",
+          "LeftMouse"
+        ]
+      },
+      {
+        "name": "Interact",
+        "keys": [
+          "E"
+        ]
+      },
+      {
+        "name": "Sprint",
+        "keys": [
+          "Shift"
+        ]
+      },
+      {
+        "name": "Restart",
+        "keys": [
+          "R"
+        ]
+      }
+    ]
+  },
+  "build": {
+    "output": "dist",
+    "targets": [
+      "linux",
+      "android",
+      "web"
+    ]
+  }
+}

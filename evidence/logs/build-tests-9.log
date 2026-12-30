@@ -1,0 +1,26 @@
+[0/2] Re-checking globbed directories...
+[1/26] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/AgentServer.cpp.o
+[2/26] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Cli.cpp.o
+[3/26] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Tools.cpp.o
+[4/26] Building CXX object CMakeFiles/xem_engine.dir/engine/anim/Anim.cpp.o
+[5/26] Building CXX object CMakeFiles/xem_engine.dir/engine/diagnostics/Diagnostics.cpp.o
+[6/26] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/ComponentRegistry.cpp.o
+[7/26] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/Registry.cpp.o
+[8/26] Building CXX object CMakeFiles/xem_engine.dir/engine/nav/Nav.cpp.o
+[9/26] Building CXX object CMakeFiles/xem_engine.dir/engine/physics/Physics.cpp.o
+[10/26] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Renderer.cpp.o
+[11/26] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/BuildExport.cpp.o
+[12/26] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o
+[13/26] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Playtest.cpp.o
+[14/26] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/ScriptBindings.cpp.o
+[15/26] Building CXX object CMakeFiles/xem_engine.dir/engine/scene/Scene.cpp.o
+[16/26] Building CXX object CMakeFiles/xem_engine.dir/engine/ui/UIRenderer.cpp.o
+[17/26] Building CXX object CMakeFiles/xem_engine.dir/engine/worldgen/WorldGen.cpp.o
+[18/26] Linking CXX static library libxem_engine.a
+[19/26] Building CXX object CMakeFiles/xem_tests.dir/tests/integration/IntegrationTests.cpp.o
+[20/26] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o
+[21/26] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/SystemsTests.cpp.o
+[22/26] Building CXX object CMakeFiles/xem_bench.dir/tests/performance/bench_main.cpp.o
+[23/26] Linking CXX executable bin/xem
+[24/26] Linking CXX executable bin/xem_tests
+[25/26] Linking CXX executable bin/xem_bench

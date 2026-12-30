@@ -1,0 +1,15 @@
+[0/2] Re-checking globbed directories...
+[1/7] Building CXX object CMakeFiles/xem_engine.dir/engine/scripting/LuaEngine.cpp.o
+FAILED: [code=1] CMakeFiles/xem_engine.dir/engine/scripting/LuaEngine.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIC -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_engine.dir/engine/scripting/LuaEngine.cpp.o -MF CMakeFiles/xem_engine.dir/engine/scripting/LuaEngine.cpp.o.d -o CMakeFiles/xem_engine.dir/engine/scripting/LuaEngine.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/scripting/LuaEngine.cpp
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/scripting/LuaEngine.cpp:65:5: error: no matching function for call to 'lua_sethook'
+   65 |     lua_sethook(L, luaHook, LUA_MASKCOUNT, 4000);
+      |     ^~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src/lua.h:468:15: note: candidate function not viable: no known conversion from 'void (lua_State *, lua_Debug *)' (aka 'void (lua_State *, xem::lua_Debug *)') to 'lua_Hook' (aka 'void (*)(lua_State *, lua_Debug *)') for 2nd argument
+  468 | LUA_API void (lua_sethook) (lua_State *L, lua_Hook func, int mask, int count);
+      |               ^                           ~~~~~~~~~~~~~
+1 error generated.
+[2/7] Building CXX object CMakeFiles/xem_engine.dir/engine/ui/UIRenderer.cpp.o
+[3/7] Building CXX object CMakeFiles/xem_engine.dir/engine/physics/Physics.cpp.o
+[4/7] Building CXX object CMakeFiles/xem_engine.dir/engine/scene/Scene.cpp.o
+ninja: build stopped: subcommand failed.

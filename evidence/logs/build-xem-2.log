@@ -1,0 +1,66 @@
+[0/2] Re-checking globbed directories...
+[1/19] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/Registry.cpp.o
+[2/19] Building CXX object CMakeFiles/xem_engine.dir/engine/diagnostics/Diagnostics.cpp.o
+[3/19] Building CXX object CMakeFiles/xem_engine.dir/engine/editor/EmbeddedAssets.cpp.o
+[4/19] Building CXX object CMakeFiles/xem_engine.dir/engine/nav/Nav.cpp.o
+[5/19] Building CXX object CMakeFiles/xem_engine.dir/engine/physics/Physics.cpp.o
+[6/19] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Tools.cpp.o
+[7/19] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/BuildExport.cpp.o
+[8/19] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o
+FAILED: [code=1] CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIC -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o -MF CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o.d -o CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Engine.cpp
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Engine.cpp:136:30: error: no member named 'findByName' in 'xem::Scene'
+  136 |         Entity cube = loaded.findByName("SpinCube");
+      |                       ~~~~~~ ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Engine.cpp:333:23: error: no matching constructor for initialization of 'Vec4'
+  333 |             p.color = Vec4{Vec3::lerp(em->colorStart.xyz(), em->colorEnd.xyz(), t),
+      |                       ^   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  334 |                            lerpf(em->colorStart.w, em->colorEnd.w, t)};
+      |                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Math.h:73:8: note: candidate constructor (the implicit copy constructor) not viable: requires 1 argument, but 2 were provided
+   73 | struct Vec4 {
+      |        ^~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Math.h:73:8: note: candidate constructor (the implicit move constructor) not viable: requires 1 argument, but 2 were provided
+   73 | struct Vec4 {
+      |        ^~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Math.h:75:5: note: candidate constructor not viable: requires 0 arguments, but 2 were provided
+   75 |     Vec4() = default;
+      |     ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/core/Math.h:76:5: note: candidate constructor not viable: requires at least 3 arguments, but 2 were provided
+   76 |     Vec4(float x_, float y_, float z_, float w_ = 1) : x(x_), y(y_), z(z_), w(w_) {}
+      |     ^    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Engine.cpp:473:5: error: use of undeclared identifier 'lua_getglobal'
+  473 |     lua_getglobal(L, ui->onClick.c_str());
+      |     ^~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Engine.cpp:474:9: error: use of undeclared identifier 'lua_isfunction'
+  474 |     if (lua_isfunction(L, -1)) {
+      |         ^~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Engine.cpp:475:13: error: use of undeclared identifier 'lua_pcall'
+  475 |         if (lua_pcall(L, 0, 0, 0) != LUA_OK) {
+      |             ^~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Engine.cpp:475:38: error: use of undeclared identifier 'LUA_OK'
+  475 |         if (lua_pcall(L, 0, 0, 0) != LUA_OK) {
+      |                                      ^~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Engine.cpp:476:31: error: use of undeclared identifier 'lua_tostring'
+  476 |             std::string err = lua_tostring(L, -1) ? lua_tostring(L, -1) : "click error";
+      |                               ^~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Engine.cpp:476:53: error: use of undeclared identifier 'lua_tostring'
+  476 |             std::string err = lua_tostring(L, -1) ? lua_tostring(L, -1) : "click error";
+      |                                                     ^~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Engine.cpp:478:13: error: use of undeclared identifier 'lua_pop'
+  478 |             lua_pop(L, 1);
+      |             ^~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Engine.cpp:481:9: error: use of undeclared identifier 'lua_pop'
+  481 |         lua_pop(L, 1);
+      |         ^~~~~~~
+10 errors generated.
+[9/19] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Renderer.cpp.o
+[10/19] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Playtest.cpp.o
+FAILED: [code=1] CMakeFiles/xem_engine.dir/engine/runtime/Playtest.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIC -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_engine.dir/engine/runtime/Playtest.cpp.o -MF CMakeFiles/xem_engine.dir/engine/runtime/Playtest.cpp.o.d -o CMakeFiles/xem_engine.dir/engine/runtime/Playtest.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Playtest.cpp
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/runtime/Playtest.cpp:38:27: error: no member named 'findByName' in 'xem::Scene'
+   38 |     Entity player = scene.findByName("Player");
+      |                     ~~~~~ ^
+1 error generated.
+[11/19] Building CXX object CMakeFiles/xem_engine.dir/engine/ecs/ComponentRegistry.cpp.o
+ninja: build stopped: subcommand failed.

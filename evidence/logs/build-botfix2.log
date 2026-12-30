@@ -1,0 +1,10 @@
+[0/2] Re-checking globbed directories...
+[1/10] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/AgentServer.cpp.o
+[2/10] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Cli.cpp.o
+[3/10] Building CXX object CMakeFiles/xem_engine.dir/engine/agent/Tools.cpp.o
+[4/10] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/BuildExport.cpp.o
+[5/10] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o
+[6/10] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Playtest.cpp.o
+[7/10] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/ScriptBindings.cpp.o
+[8/10] Linking CXX static library libxem_engine.a
+[9/10] Linking CXX executable bin/xem

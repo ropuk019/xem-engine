@@ -1,0 +1,21 @@
+[0/2] Re-checking globbed directories...
+[1/7] Building CXX object CMakeFiles/xem_engine.dir/engine/render/TextDraw.cpp.o
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/render/TextDraw.cpp:4:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb/stb_easy_font.h:195:13: warning: unused function 'stb_easy_font_spacing' [-Wunused-function]
+  195 | static void stb_easy_font_spacing(float spacing)
+      |             ^~~~~~~~~~~~~~~~~~~~~
+1 warning generated.
+[2/7] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Rasterizer.cpp.o
+[3/7] Building CXX object CMakeFiles/xem_engine.dir/engine/scene/Manifest.cpp.o
+[4/7] Building CXX object CMakeFiles/xem_engine.dir/engine/render/Renderer.cpp.o
+[5/7] Building CXX object CMakeFiles/xem_engine.dir/engine/scene/Scene.cpp.o
+FAILED: [code=1] CMakeFiles/xem_engine.dir/engine/scene/Scene.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIC -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_engine.dir/engine/scene/Scene.cpp.o -MF CMakeFiles/xem_engine.dir/engine/scene/Scene.cpp.o.d -o CMakeFiles/xem_engine.dir/engine/scene/Scene.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/engine/scene/Scene.cpp
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/scene/Scene.cpp:202:5: error: 'this' argument to member function 'updateTransforms' has type 'const xem::Scene', but function is not marked const
+  202 |     updateTransforms();
+      |     ^~~~~~~~~~~~~~~~
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/scene/Scene.cpp:96:13: note: 'updateTransforms' declared here
+   96 | void Scene::updateTransforms() {
+      |             ^
+1 error generated.
+ninja: build stopped: subcommand failed.

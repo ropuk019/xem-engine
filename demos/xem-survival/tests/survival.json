@@ -1,0 +1,47 @@
+{
+  "name": "survival-bot-smoke",
+  "max_frames": 3600,
+  "fixed_dt": 0.016666666666666666,
+  "bot": "survival",
+  "screenshots": [
+    {
+      "frame": 120,
+      "path": "bot_start.png"
+    },
+    {
+      "frame": 1200,
+      "path": "bot_mid.png"
+    },
+    {
+      "frame": 3000,
+      "path": "bot_late.png"
+    }
+  ],
+  "assertions": [
+    {
+      "type": "entity_exists",
+      "target": "Player"
+    },
+    {
+      "type": "entity_exists",
+      "target": "Enemy1"
+    },
+    {
+      "type": "component",
+      "entity": "Player",
+      "component": "Health",
+      "property": "current",
+      "op": ">",
+      "value": 0,
+      "frame": 300
+    },
+    {
+      "type": "component",
+      "entity": "Player",
+      "component": "Inventory",
+      "property": "gold",
+      "op": ">=",
+      "value": 0
+    }
+  ]
+}

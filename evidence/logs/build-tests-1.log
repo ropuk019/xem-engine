@@ -1,0 +1,46 @@
+[0/2] Re-checking globbed directories...
+[1/8] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/main.cpp.o
+[2/8] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o
+FAILED: [code=1] CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/tests -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIE -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o -MF CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o.d -o CMakeFiles/xem_tests.dir/tests/unit/CoreTests.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp
+In file included from /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp:5:
+/data/user/0/ai.antigem/files/home/projects/xem-engine/engine/ecs/Registry.h:125:17: error: no matching function for call to object of type '(lambda at /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp:68:38)'
+  125 |                 f(e, p.data[i], *get<Cs>(e)...);
+      |                 ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp:68:7: note: in instantiation of function template specialization 'xem::Registry::each<xem::Transform, xem::HierarchyComp, (lambda at /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp:68:38)>' requested here
+   68 |     r.each<Transform, HierarchyComp>([&](Entity, Transform&){ ++seen; });
+      |       ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/CoreTests.cpp:68:38: note: candidate function not viable: requires 2 arguments, but 4 were provided
+   68 |     r.each<Transform, HierarchyComp>([&](Entity, Transform&){ ++seen; });
+      |                                      ^   ~~~~~~~~~~~~~~~~~~
+1 error generated.
+[3/8] Building CXX object CMakeFiles/xem_tests.dir/tests/unit/SystemsTests.cpp.o
+FAILED: [code=1] CMakeFiles/xem_tests.dir/tests/unit/SystemsTests.cpp.o 
+/data/user/0/ai.antigem/files/usr/bin/c++  -I/data/user/0/ai.antigem/files/home/projects/xem-engine/engine -I/data/user/0/ai.antigem/files/home/projects/xem-engine/tests -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/stb -I/data/user/0/ai.antigem/files/home/projects/xem-engine/third_party/lua/src -O3 -DNDEBUG -std=c++20 -fPIE -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers -Wno-unused-variable -MD -MT CMakeFiles/xem_tests.dir/tests/unit/SystemsTests.cpp.o -MF CMakeFiles/xem_tests.dir/tests/unit/SystemsTests.cpp.o.d -o CMakeFiles/xem_tests.dir/tests/unit/SystemsTests.cpp.o -c /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp
+/data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:138:10: error: no template named 'unordered_set' in namespace 'std'; did you mean 'unordered_map'?
+  138 |     std::unordered_set<u32> colors;
+      |     ~~~~~^~~~~~~~~~~~~
+      |          unordered_map
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/unordered_map:1040:7: note: 'unordered_map' declared here
+ 1040 | class unordered_map {
+      |       ^
+/data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:138:10: error: too few template arguments for class template 'unordered_map'
+  138 |     std::unordered_set<u32> colors;
+      |          ^
+/data/user/0/ai.antigem/files/usr/bin/../../usr/include/c++/v1/unordered_map:1040:7: note: template is declared here
+ 1035 | template <class _Key,
+      | ~~~~~~~~~~~~~~~~~~~~~
+ 1036 |           class _Tp,
+      |           ~~~~~~~~~~
+ 1037 |           class _Hash  = hash<_Key>,
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1038 |           class _Pred  = equal_to<_Key>,
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1039 |           class _Alloc = allocator<pair<const _Key, _Tp> > >
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1040 | class unordered_map {
+      |       ^
+2 errors generated.
+[4/8] Building CXX object CMakeFiles/xem_tests.dir/tests/integration/IntegrationTests.cpp.o
+[5/8] Building CXX object CMakeFiles/xem_bench.dir/tests/performance/bench_main.cpp.o
+ninja: build stopped: subcommand failed.

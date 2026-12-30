@@ -1,0 +1,23 @@
+PASS project_agent_scene_and_play_lifecycle
+PASS playtest_scenario_records_frame
+PASS validator_detects_broken_script_and_missing_asset
+PASS math_vectors_and_matrices
+PASS json_parse_dump_and_errors
+PASS ecs_components_hierarchy_and_queries
+PASS scene_serialization_and_transforms
+PASS deterministic_rng_and_noise
+PASS input_actions_and_edges
+PASS audio_synthesis_mixing_and_wav_round_trip
+dynamic ball y=9.98903 vel=0 contacts=1
+FAIL [physics_dynamic_body_lands] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:30: p.y>.35f && p.y<.75f
+player pos=0,0,0 grounded=1 vel=0
+FAIL [character_controller_moves_and_jumps] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:46: p.x>1.5f
+FAIL [character_controller_moves_and_jumps] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:49: s.registry.get<Transform>(player)->position.y>0.05f
+2d ball y=9.99903 vel=0
+FAIL [physics_raycast_and_2d] /data/user/0/ai.antigem/files/home/projects/xem-engine/tests/unit/SystemsTests.cpp:73: bt->position.y>.3f && bt->position.y<.8f
+PASS nav_astar_finds_detour
+PASS animation_and_state_machine
+PASS lua_sandbox_limits
+PASS renderer_draws_scene_geometry
+PASS worldgen_deterministic
+15/18 tests passed, 4 assertion failure(s)

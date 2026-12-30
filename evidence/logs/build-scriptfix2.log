@@ -1,0 +1,6 @@
+[0/2] Re-checking globbed directories...
+[1/6] Building CXX object CMakeFiles/xem_engine.dir/engine/runtime/Engine.cpp.o
+[2/6] Linking CXX static library libxem_engine.a
+[3/6] Linking CXX executable bin/xem
+[4/6] Linking CXX executable bin/xem_tests
+[5/6] Linking CXX executable bin/xem_bench
